@@ -64,7 +64,6 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
-        
         if (groundCheck != null)
         {
             estaNoChao = Physics2D.OverlapCircle(groundCheck.position, raioCheck, camadaChao);
@@ -87,12 +86,12 @@ public class PlayerController : MonoBehaviour
 
         movimentoHorizontal = Input.GetAxisRaw("Horizontal");
 
-        if (Input.GetButtonDown("Jump") && estaNoChao && !estaAtacando)
+        if ((Input.GetButtonDown("Jump") || Input.GetKeyDown(KeyCode.JoystickButton0)) && estaNoChao && !estaAtacando)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, forcaPulo);
         }
 
-        if (Input.GetKeyDown(KeyCode.LeftShift))
+        if (Input.GetKeyDown(KeyCode.LeftShift) || Input.GetKeyDown(KeyCode.JoystickButton5))
         {
             estaCorrendo = !estaCorrendo;
         }
@@ -102,7 +101,7 @@ public class PlayerController : MonoBehaviour
         else if (movimentoHorizontal < 0)
             transform.localScale = new Vector3(-1, 1, 1);
 
-        if (Input.GetKeyDown(KeyCode.T) && !estaAtacando)
+        if ((Input.GetKeyDown(KeyCode.T) || Input.GetKeyDown(KeyCode.JoystickButton2)) && !estaAtacando)
         {
             Atacar();
         }
@@ -202,7 +201,6 @@ public class PlayerController : MonoBehaviour
         StartCoroutine(RotinaInvencibilidade());
     }
 
-    
     void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.layer == LayerMask.NameToLayer("Hazard"))
@@ -211,7 +209,6 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    
     void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.layer == LayerMask.NameToLayer("Hazard"))
@@ -220,17 +217,14 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    // --- Função de Morte Instantânea ---
     void MorrerInstantaneamente()
     {
         if (estaMorto) return; 
 
         Debug.Log("O João caiu nos espinhos!");
-        
 
         vidaAtual = 0;
         AtualizarHUD();
-
 
         Morrer(); 
     }
@@ -253,10 +247,8 @@ public class PlayerController : MonoBehaviour
 
     IEnumerator RotinaMorte()
     {
-        // Espera o knockback e a animação de morte
         yield return new WaitForSeconds(2f);
 
-        // Ativa a tela preta e escurece
         if (telaPreta != null)
         {
             telaPreta.gameObject.SetActive(true);
@@ -275,7 +267,6 @@ public class PlayerController : MonoBehaviour
             telaPreta.color = cor;
         }
 
-        // Espera meio segundo e recarrega
         yield return new WaitForSeconds(0.5f);
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
@@ -294,12 +285,11 @@ public class PlayerController : MonoBehaviour
 
     void FixedUpdate()
     {
-        // Se estiver morto, verifica se está no chão e para o escorregamento
         if (estaMorto)
         {
             if (estaNoChao)
             {
-                rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y); 
+                rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
             }
             return;
         }

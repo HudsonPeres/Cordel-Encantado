@@ -25,7 +25,6 @@ public class TeobaldoJump : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
         
-
         AudioSource[] sources = GetComponents<AudioSource>();
         if (sources.Length >= 2)
         {
@@ -44,29 +43,27 @@ public class TeobaldoJump : MonoBehaviour
         {
             if (estaNoChao)
             {
-           
                 if (!audioGalope.isPlaying) audioGalope.UnPause();
             }
             else
             {
-                // Se está no ar, pausa o som
                 if (audioGalope.isPlaying) audioGalope.Pause();
             }
         }
 
-        // Lógica do Pulo
-        if (Input.GetButtonDown("Jump") && estaNoChao)
+        // Apertar para pular (Teclado: Espaço ou W / Controle: Botão A)
+        if ((Input.GetButtonDown("Jump") || Input.GetKeyDown(KeyCode.W) || Input.GetKeyDown(KeyCode.JoystickButton0)) && estaNoChao)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, forcaPulo);
             
-           
             if (somPulo != null && audioSFX != null)
             {
                 audioSFX.PlayOneShot(somPulo);
             }
         }
 
-        if (Input.GetButtonUp("Jump") && rb.linearVelocity.y > 0)
+        // Soltar para cortar o pulo (Teclado ou Controle)
+        if ((Input.GetButtonUp("Jump") || Input.GetKeyUp(KeyCode.W) || Input.GetKeyUp(KeyCode.JoystickButton0)) && rb.linearVelocity.y > 0)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * multiplicadorQueda);
         }
