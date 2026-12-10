@@ -4,24 +4,36 @@ using UnityEngine.EventSystems;
 public class MenuButton : MonoBehaviour, ISelectHandler, IDeselectHandler
 {
     private Vector3 escalaNormal;
-    [Tooltip("Multiplicador de tamanho ao selecionar. 1.1 = 10% maior.")]
-    public float multiplicadorSelecao = 1.2f; // Aumenta 20%
+    public float multiplicadorSelecao = 1.2f;
 
-    void Start()
+    void Awake()
     {
+        // Tenta guardar o tamanho no Awake
+        AtualizarEscalaNormal();
+    }
 
-        escalaNormal = transform.localScale;
+    void OnEnable()
+    {
+        // Quando o Painel_Pausa for ativado, ele guarda o tamanho real novamente
+        AtualizarEscalaNormal();
+    }
+
+    void AtualizarEscalaNormal()
+    {
+        // Se o tamanho atual não for zero, guarda-o. Se for zero, usa 1 como segurança.
+        if (transform.localScale != Vector3.zero)
+            escalaNormal = transform.localScale;
+        else
+            escalaNormal = Vector3.one;
     }
 
     public void OnSelect(BaseEventData eventData)
     {
-
         transform.localScale = escalaNormal * multiplicadorSelecao; 
     }
 
     public void OnDeselect(BaseEventData eventData)
     {
-
         transform.localScale = escalaNormal; 
     }
 }

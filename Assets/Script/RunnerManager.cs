@@ -18,7 +18,7 @@ public class RunnerManager : MonoBehaviour
     private Rigidbody2D rbTeobaldo;
     private bool correndo = true;
     private Animator anim;
-    private AudioSource audioSourceTeobaldo;
+    private AudioSource audioSourceTeobaldo; 
 
     void Start()
     {
@@ -26,9 +26,8 @@ public class RunnerManager : MonoBehaviour
         {
             rbTeobaldo = teobaldo.GetComponent<Rigidbody2D>();
             anim = teobaldo.GetComponent<Animator>();
-            audioSourceTeobaldo = teobaldo.GetComponent<AudioSource>();
+            audioSourceTeobaldo = teobaldo.GetComponent<AudioSource>(); 
         }
-
 
         if (audioSourceTeobaldo != null) 
         {
@@ -42,8 +41,20 @@ public class RunnerManager : MonoBehaviour
 
         tempoDecorrido += Time.deltaTime;
 
+        // Velocidade base que vai aumentando com o tempo
         float progresso = tempoDecorrido / tempoTotalCorrida;
-        float velocidadeAtual = Mathf.Lerp(velocidadeInicial, velocidadeMaxima, progresso);
+        float velocidadeBase = Mathf.Lerp(velocidadeInicial, velocidadeMaxima, progresso);
+
+        float inputVertical = Input.GetAxisRaw("Vertical"); 
+        
+        float modificadorVelocidade = 0f;
+        if (inputVertical > 0.1f) 
+            modificadorVelocidade = 3f; // Acelera
+        else if (inputVertical < -0.1f) 
+            modificadorVelocidade = -3f; // Freia
+
+        // Aplica a velocidade final e nunca deixa ficar negativo para ele não andar para trás)
+        float velocidadeAtual = Mathf.Max(1f, velocidadeBase + modificadorVelocidade);
 
         rbTeobaldo.linearVelocity = new Vector2(velocidadeAtual, rbTeobaldo.linearVelocity.y);
 
@@ -60,25 +71,14 @@ public class RunnerManager : MonoBehaviour
         if (rbTeobaldo != null) rbTeobaldo.linearVelocity = Vector2.zero; 
         if (anim != null) anim.SetFloat("speed", 0f); 
 
-        if (teobaldo != null)
+        AudioSource[] sources = teobaldo.GetComponents<AudioSource>();
+        if (sources.Length >= 2)
         {
-            AudioSource[] sources = teobaldo.GetComponents<AudioSource>();
-            if (sources.Length >= 2)
-            {
-                sources[0].Stop(); 
-                
-                if (somRelincho != null)
-                    sources[1].PlayOneShot(somRelincho); 
-            }
-            else if (audioSourceTeobaldo != null)
-            {
-                if (audioSourceTeobaldo.isPlaying) audioSourceTeobaldo.Stop();
-                if (somRelincho != null) audioSourceTeobaldo.PlayOneShot(somRelincho);
-            }
-
-            
-            TeobaldoJump jumpScript = teobaldo.GetComponent<TeobaldoJump>();
-            if (jumpScript != null) jumpScript.enabled = false;
+            sources[0].Stop(); 
+            if (somRelincho != null) sources[1].PlayOneShot(somRelincho);
         }
+        
+        TeobaldoJump jumpScript = teobaldo.GetComponent<TeobaldoJump>();
+        if (jumpScript != null) jumpScript.enabled = false;
     }
 }
