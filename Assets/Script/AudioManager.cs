@@ -39,7 +39,7 @@ public class AudioManager : MonoBehaviour
 
     void Start()
     {
-        // a música toca logo no menu
+        // Garante que a música toca logo na primeira cena
         if (SceneManager.GetActiveScene().name == "MainMenu" || SceneManager.GetActiveScene().name == "Intro")
             TrocarMusica(musicaMenuIntro);
         else
@@ -50,13 +50,17 @@ public class AudioManager : MonoBehaviour
     {
         if (scene.name == "MainMenu" || scene.name == "Intro")
             TrocarMusica(musicaMenuIntro);
-        else if (scene.name == "SampleScene" || scene.name == "Fase_1_1")
+        else
             TrocarMusica(musicaJogo);
     }
 
     void TrocarMusica(AudioClip novaMusica)
     {
-        if (novaMusica == null || audioSourceMusica == null || audioSourceMusica.clip == novaMusica) return;
+        if (novaMusica == null || audioSourceMusica == null) return;
+        
+        // CORREÇÃO: Verifica se a música é a mesma E se já está a tocar
+        if (audioSourceMusica.clip == novaMusica && audioSourceMusica.isPlaying) return;
+        
         audioSourceMusica.clip = novaMusica;
         audioSourceMusica.Play();
     }
