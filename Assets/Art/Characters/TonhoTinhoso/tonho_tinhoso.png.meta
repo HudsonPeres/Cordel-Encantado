@@ -1,0 +1,496 @@
+fileFormatVersion: 2
+guid: b9a3043ac9c5c4f4c871c6b5a3003b84
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4273565561721062478
+    second: tonho_tinhoso_0
+  - first:
+      213: -2492631995481436681
+    second: tonho_tinhoso_1
+  - first:
+      213: -6927385498056905118
+    second: tonho_tinhoso_2
+  - first:
+      213: 4709779579649798203
+    second: tonho_tinhoso_3
+  - first:
+      213: -2574819042495211974
+    second: tonho_tinhoso_4
+  - first:
+      213: -2980198069872680941
+    second: tonho_tinhoso_5
+  - first:
+      213: -6244418886598238860
+    second: tonho_tinhoso_6
+  - first:
+      213: -3098117060513347456
+    second: tonho_tinhoso_7
+  - first:
+      213: 7636863386917646991
+    second: tonho_tinhoso_8
+  - first:
+      213: 3655587793544863691
+    second: tonho_tinhoso_9
+  - first:
+      213: -2074047765573539812
+    second: tonho_tinhoso_10
+  - first:
+      213: -4420698754046796798
+    second: tonho_tinhoso_11
+  - first:
+      213: 3538657203798758861
+    second: tonho_tinhoso_12
+  - first:
+      213: 5513358831319757331
+    second: tonho_tinhoso_13
+  - first:
+      213: -2714034225424396396
+    second: tonho_tinhoso_14
+  - first:
+      213: 5800415867933822870
+    second: tonho_tinhoso_15
+  - first:
+      213: -817062387281227011
+    second: tonho_tinhoso_16
+  - first:
+      213: 1836501688668507742
+    second: tonho_tinhoso_17
+  - first:
+      213: -1272280677882063542
+    second: tonho_tinhoso_18
+  - first:
+      213: 1784361389865341374
+    second: tonho_tinhoso_19
+  - first:
+      213: -6801693671564809406
+    second: tonho_tinhoso_20
+  - first:
+      213: -2645414168294616360
+    second: tonho_tinhoso_21
+  - first:
+      213: 462744964765640168
+    second: tonho_tinhoso_22
+  - first:
+      213: -7405680066471327496
+    second: tonho_tinhoso_23
+  - first:
+      213: 8271753704180430999
+    second: tonho_tinhoso_24
+  - first:
+      213: -5404813316019598460
+    second: tonho_tinhoso_25
+  - first:
+      213: -6734364029884990221
+    second: tonho_tinhoso_26
+  - first:
+      213: -7090925581236625299
+    second: tonho_tinhoso_27
+  - first:
+      213: 1963195342265500882
+    second: tonho_tinhoso_28
+  - first:
+      213: -4256047577110722279
+    second: tonho_tinhoso_29
+  - first:
+      213: -825065327978035173
+    second: tonho_tinhoso_30
+  - first:
+      213: 2118541437905115495
+    second: tonho_tinhoso_31
+  - first:
+      213: 9011924734476253865
+    second: tonho_tinhoso_32
+  - first:
+      213: 4113178262670717447
+    second: tonho_tinhoso_33
+  - first:
+      213: 2678470237568196398
+    second: tonho_tinhoso_34
+  - first:
+      213: -301242531550317850
+    second: tonho_tinhoso_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tonho_tinhoso_4
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 794
+        width: 163
+        height: 227
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36592b09b7644cd0800000000000000
+      internalID: -2574819042495211974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tonho_tinhoso_5
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 794
+        width: 153
+        height: 222
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3102fec25a534a6d0800000000000000
+      internalID: -2980198069872680941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tonho_tinhoso_6
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 800
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d52936b1e5759a0800000000000000
+      internalID: -6244418886598238860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tonho_tinhoso_7
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 794
+        width: 189
+        height: 208
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088468fa2f64105d0800000000000000
+      internalID: -3098117060513347456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tonho_tinhoso_28
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 179
+        width: 201
+        height: 170
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4cf6823cbae3b10800000000000000
+      internalID: 1963195342265500882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tonho_tinhoso_29
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 27
+        width: 291
+        height: 254
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9194723374b7fe4c0800000000000000
+      internalID: -4256047577110722279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tonho_tinhoso_31
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 18
+        width: 195
+        height: 207
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76997489632966d10800000000000000
+      internalID: 2118541437905115495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tonho_tinhoso_33
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 14
+        width: 163
+        height: 250
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702b85c56d1f41930800000000000000
+      internalID: 4113178262670717447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tonho_tinhoso_34
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 16
+        width: 148
+        height: 225
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f55bb6d76db2520800000000000000
+      internalID: 2678470237568196398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tonho_tinhoso_35
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 15
+        width: 297
+        height: 207
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e234bb7385c1dbf0800000000000000
+      internalID: -301242531550317850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 61f3e5614c1bd7c1698ace014d004c48
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tonho_tinhoso_0: -4273565561721062478
+      tonho_tinhoso_1: -2492631995481436681
+      tonho_tinhoso_10: -2074047765573539812
+      tonho_tinhoso_11: -4420698754046796798
+      tonho_tinhoso_12: 3538657203798758861
+      tonho_tinhoso_13: 5513358831319757331
+      tonho_tinhoso_14: -2714034225424396396
+      tonho_tinhoso_15: 5800415867933822870
+      tonho_tinhoso_16: -817062387281227011
+      tonho_tinhoso_17: 1836501688668507742
+      tonho_tinhoso_18: -1272280677882063542
+      tonho_tinhoso_19: 1784361389865341374
+      tonho_tinhoso_2: -6927385498056905118
+      tonho_tinhoso_20: -6801693671564809406
+      tonho_tinhoso_21: -2645414168294616360
+      tonho_tinhoso_22: 462744964765640168
+      tonho_tinhoso_23: -7405680066471327496
+      tonho_tinhoso_24: 8271753704180430999
+      tonho_tinhoso_25: -5404813316019598460
+      tonho_tinhoso_26: -6734364029884990221
+      tonho_tinhoso_27: -7090925581236625299
+      tonho_tinhoso_28: 1963195342265500882
+      tonho_tinhoso_29: -4256047577110722279
+      tonho_tinhoso_3: 4709779579649798203
+      tonho_tinhoso_30: -825065327978035173
+      tonho_tinhoso_31: 2118541437905115495
+      tonho_tinhoso_32: 9011924734476253865
+      tonho_tinhoso_33: 4113178262670717447
+      tonho_tinhoso_34: 2678470237568196398
+      tonho_tinhoso_35: -301242531550317850
+      tonho_tinhoso_4: -2574819042495211974
+      tonho_tinhoso_5: -2980198069872680941
+      tonho_tinhoso_6: -6244418886598238860
+      tonho_tinhoso_7: -3098117060513347456
+      tonho_tinhoso_8: 7636863386917646991
+      tonho_tinhoso_9: 3655587793544863691
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

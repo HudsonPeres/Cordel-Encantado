@@ -1,0 +1,328 @@
+fileFormatVersion: 2
+guid: 7f9595575b2ef8408adcc6088002f6c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2401598909538102559
+    second: Tiles de Caverna em Linogravura(2)_0
+  - first:
+      213: 4079292445361851318
+    second: Tiles de Caverna em Linogravura(2)_1
+  - first:
+      213: 4939392112872110164
+    second: Tiles de Caverna em Linogravura(2)_2
+  - first:
+      213: 2631883476768678296
+    second: Tiles de Caverna em Linogravura(2)_3
+  - first:
+      213: 5051469350848618117
+    second: Tiles de Caverna em Linogravura(2)_4
+  - first:
+      213: 1009165209626988741
+    second: Tiles de Caverna em Linogravura(2)_5
+  - first:
+      213: -9210176873960537477
+    second: Tiles de Caverna em Linogravura(2)_6
+  - first:
+      213: 2054582796781160080
+    second: Tiles de Caverna em Linogravura(2)_7
+  - first:
+      213: 6103901303854944045
+    second: Tiles de Caverna em Linogravura(2)_8
+  - first:
+      213: -1262102485385603710
+    second: Tiles de Caverna em Linogravura(2)_9
+  - first:
+      213: -1637156333711806503
+    second: Tiles de Caverna em Linogravura(2)_10
+  - first:
+      213: 2504133618889209232
+    second: Tiles de Caverna em Linogravura(2)_11
+  - first:
+      213: 6433479661210212828
+    second: Tiles de Caverna em Linogravura(2)_12
+  - first:
+      213: -4331080135911536839
+    second: Tiles de Caverna em Linogravura(2)_13
+  - first:
+      213: 7008816297500139202
+    second: Tiles de Caverna em Linogravura(2)_14
+  - first:
+      213: 5203641181587327505
+    second: Tiles de Caverna em Linogravura(2)_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tiles de Caverna em Linogravura(2)_0
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 481
+        width: 564
+        height: 501
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -282, y: -250.5}
+        - {x: 282, y: -250.5}
+        - {x: 282, y: 249.5}
+        - {x: -282, y: 250.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1debf7eb71345120800000000000000
+      internalID: 2401598909538102559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles de Caverna em Linogravura(2)_3
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 33
+        width: 587
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -293.5, y: -93.5}
+        - {x: 293.5, y: -93.5}
+        - {x: 293.5, y: 48.5}
+        - {x: 206.5, y: 70.5}
+        - {x: 18.5, y: 10.5}
+        - {x: -125.5, y: 34.5}
+        - {x: -292.5, y: 41.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 891640be314568420800000000000000
+      internalID: 2631883476768678296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles de Caverna em Linogravura(2)_4
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 480
+        width: 589
+        height: 289
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -294.5, y: -144.5}
+        - {x: 294.5, y: -144.5}
+        - {x: 294.5, y: -38.5}
+        - {x: 252.5, y: 108.5}
+        - {x: 234.5, y: -7.5}
+        - {x: 196.5, y: 138.5}
+        - {x: 141.5, y: 2.5}
+        - {x: 103.5, y: 144.5}
+        - {x: 64.5, y: -13.5}
+        - {x: 25.5, y: 129.5}
+        - {x: -1.5, y: -17.5}
+        - {x: -45.5, y: 135.5}
+        - {x: -68.5, y: -19.5}
+        - {x: -142.5, y: 102.5}
+        - {x: -152.5, y: -33.5}
+        - {x: -188.5, y: 138.5}
+        - {x: -214.5, y: -5.5}
+        - {x: -269.5, y: 81.5}
+        - {x: -294.5, y: -41.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58eda1b5c9c6a1640800000000000000
+      internalID: 5051469350848618117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles de Caverna em Linogravura(2)_5
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 60
+        width: 576
+        height: 369
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -285, y: -43.5}
+        - {x: -258, y: 15.5}
+        - {x: -219, y: -123.5}
+        - {x: -167, y: 60.5}
+        - {x: -113, y: -89.5}
+        - {x: -50, y: 60.5}
+        - {x: -2, y: -35.5}
+        - {x: 42, y: 57.5}
+        - {x: 100, y: -180.5}
+        - {x: 186, y: 44.5}
+        - {x: 237, y: -110.5}
+        - {x: 288, y: 79.5}
+        - {x: 286, y: 175.5}
+        - {x: -288, y: 184.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c0df7f4966410e00800000000000000
+      internalID: 1009165209626988741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8daef46e76edefce5862c4d12b8b8a45
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tiles de Caverna em Linogravura(2)_0: 2401598909538102559
+      Tiles de Caverna em Linogravura(2)_1: 4079292445361851318
+      Tiles de Caverna em Linogravura(2)_10: -1637156333711806503
+      Tiles de Caverna em Linogravura(2)_11: 2504133618889209232
+      Tiles de Caverna em Linogravura(2)_12: 6433479661210212828
+      Tiles de Caverna em Linogravura(2)_13: -4331080135911536839
+      Tiles de Caverna em Linogravura(2)_14: 7008816297500139202
+      Tiles de Caverna em Linogravura(2)_15: 5203641181587327505
+      Tiles de Caverna em Linogravura(2)_2: 4939392112872110164
+      Tiles de Caverna em Linogravura(2)_3: 2631883476768678296
+      Tiles de Caverna em Linogravura(2)_4: 5051469350848618117
+      Tiles de Caverna em Linogravura(2)_5: 1009165209626988741
+      Tiles de Caverna em Linogravura(2)_6: -9210176873960537477
+      Tiles de Caverna em Linogravura(2)_7: 2054582796781160080
+      Tiles de Caverna em Linogravura(2)_8: 6103901303854944045
+      Tiles de Caverna em Linogravura(2)_9: -1262102485385603710
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,574 @@
+fileFormatVersion: 2
+guid: e4eae8d8e257f7eb595bdcecaad8add8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1380945721992247623
+    second: Sprite Sheet de Burro Amarrado em Idle_0
+  - first:
+      213: -8104454256957004372
+    second: Sprite Sheet de Burro Amarrado em Idle_1
+  - first:
+      213: -8424375446326733044
+    second: Sprite Sheet de Burro Amarrado em Idle_2
+  - first:
+      213: -282202786839754391
+    second: Sprite Sheet de Burro Amarrado em Idle_3
+  - first:
+      213: -5843132467965179335
+    second: Sprite Sheet de Burro Amarrado em Idle_4
+  - first:
+      213: -1198330748276545977
+    second: Sprite Sheet de Burro Amarrado em Idle_5
+  - first:
+      213: 9026006655251019222
+    second: Sprite Sheet de Burro Amarrado em Idle_6
+  - first:
+      213: 6218491013108735233
+    second: Sprite Sheet de Burro Amarrado em Idle_7
+  - first:
+      213: -6778318364593596809
+    second: Sprite Sheet de Burro Amarrado em Idle_8
+  - first:
+      213: -1602866061127286216
+    second: Sprite Sheet de Burro Amarrado em Idle_9
+  - first:
+      213: 841177270540538367
+    second: Sprite Sheet de Burro Amarrado em Idle_10
+  - first:
+      213: 5191589174964829112
+    second: Sprite Sheet de Burro Amarrado em Idle_11
+  - first:
+      213: -3718067165162354808
+    second: Sprite Sheet de Burro Amarrado em Idle_12
+  - first:
+      213: -1306321098660117043
+    second: Sprite Sheet de Burro Amarrado em Idle_13
+  - first:
+      213: 3974855785153389668
+    second: Sprite Sheet de Burro Amarrado em Idle_14
+  - first:
+      213: -3936954573694922370
+    second: Sprite Sheet de Burro Amarrado em Idle_15
+  - first:
+      213: -1683149440269645024
+    second: Sprite Sheet de Burro Amarrado em Idle_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 765
+        width: 351
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b68e82be25e5dce0800000000000000
+      internalID: -1380945721992247623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_1
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 765
+        width: 357
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5eca3eac1378f80800000000000000
+      internalID: -8104454256957004372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_2
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 763
+        width: 351
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c071c237a2b961b80800000000000000
+      internalID: -8424375446326733044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_3
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 763
+        width: 380
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9698acf7f0a651cf0800000000000000
+      internalID: -282202786839754391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_4
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 233
+        width: 383
+        height: 501
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a42678af509eea0800000000000000
+      internalID: -5843132467965179335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_5
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 721
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7466c81988cae5fe0800000000000000
+      internalID: -1198330748276545977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_6
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 505
+        width: 364
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d57c8a2b31d24d70800000000000000
+      internalID: 9026006655251019222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_7
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 509
+        width: 361
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d1e4321a48c4650800000000000000
+      internalID: 6218491013108735233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_8
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 507
+        width: 353
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77654e74c539ee1a0800000000000000
+      internalID: -6778318364593596809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_9
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 276
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8328afb4fc971c9e0800000000000000
+      internalID: -1602866061127286216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_10
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 251
+        width: 353
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff193b355467cab00800000000000000
+      internalID: 841177270540538367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_11
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 251
+        width: 353
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbba8139da3c0840800000000000000
+      internalID: 5191589174964829112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_12
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 252
+        width: 363
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8874479cc95c66cc0800000000000000
+      internalID: -3718067165162354808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_13
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 371
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc504c7c1e30fdde0800000000000000
+      internalID: -1306321098660117043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_14
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 0
+        width: 369
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4646973e646892730800000000000000
+      internalID: 3974855785153389668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_15
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 0
+        width: 353
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7190129ca02d59c0800000000000000
+      internalID: -3936954573694922370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite Sheet de Burro Amarrado em Idle_16
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 0
+        width: 356
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b84d4708044a8e0800000000000000
+      internalID: -1683149440269645024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sprite Sheet de Burro Amarrado em Idle_0: -1380945721992247623
+      Sprite Sheet de Burro Amarrado em Idle_1: -8104454256957004372
+      Sprite Sheet de Burro Amarrado em Idle_10: 841177270540538367
+      Sprite Sheet de Burro Amarrado em Idle_11: 5191589174964829112
+      Sprite Sheet de Burro Amarrado em Idle_12: -3718067165162354808
+      Sprite Sheet de Burro Amarrado em Idle_13: -1306321098660117043
+      Sprite Sheet de Burro Amarrado em Idle_14: 3974855785153389668
+      Sprite Sheet de Burro Amarrado em Idle_15: -3936954573694922370
+      Sprite Sheet de Burro Amarrado em Idle_16: -1683149440269645024
+      Sprite Sheet de Burro Amarrado em Idle_2: -8424375446326733044
+      Sprite Sheet de Burro Amarrado em Idle_3: -282202786839754391
+      Sprite Sheet de Burro Amarrado em Idle_4: -5843132467965179335
+      Sprite Sheet de Burro Amarrado em Idle_5: -1198330748276545977
+      Sprite Sheet de Burro Amarrado em Idle_6: 9026006655251019222
+      Sprite Sheet de Burro Amarrado em Idle_7: 6218491013108735233
+      Sprite Sheet de Burro Amarrado em Idle_8: -6778318364593596809
+      Sprite Sheet de Burro Amarrado em Idle_9: -1602866061127286216
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

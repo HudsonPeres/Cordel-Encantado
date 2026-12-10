@@ -1,0 +1,594 @@
+fileFormatVersion: 2
+guid: be4e6414596b0a6e0b1fb12fdfc537b0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4964423873351706600
+    second: Cangaceiro_melee_0
+  - first:
+      213: 4359372665551800607
+    second: Cangaceiro_melee_1
+  - first:
+      213: 283618787942276990
+    second: Cangaceiro_melee_2
+  - first:
+      213: -2215144690214080629
+    second: Cangaceiro_melee_3
+  - first:
+      213: 3157028001603461320
+    second: Cangaceiro_melee_4
+  - first:
+      213: 6680950613025117347
+    second: Cangaceiro_melee_5
+  - first:
+      213: 5262539723599313856
+    second: Cangaceiro_melee_6
+  - first:
+      213: 6513768384566307299
+    second: Cangaceiro_melee_7
+  - first:
+      213: -7655817078382936880
+    second: Cangaceiro_melee_8
+  - first:
+      213: 1988537214931237759
+    second: Cangaceiro_melee_9
+  - first:
+      213: -4868196270323499289
+    second: Cangaceiro_melee_10
+  - first:
+      213: 4409091790932212322
+    second: Cangaceiro_melee_11
+  - first:
+      213: 3094761848626343275
+    second: Cangaceiro_melee_12
+  - first:
+      213: -1347954050990724784
+    second: Cangaceiro_melee_13
+  - first:
+      213: 8655799653953852372
+    second: Cangaceiro_melee_14
+  - first:
+      213: 5889084594873957095
+    second: Cangaceiro_melee_15
+  - first:
+      213: 5294485876948435060
+    second: Cangaceiro_melee_16
+  - first:
+      213: 1416680039543416327
+    second: Cangaceiro_melee_17
+  - first:
+      213: -4758775342338885526
+    second: Cangaceiro_melee_18
+  - first:
+      213: 6551015022196434806
+    second: Cangaceiro_melee_19
+  - first:
+      213: -5342412246905898224
+    second: Cangaceiro_melee_20
+  - first:
+      213: 1368459615889860981
+    second: Cangaceiro_melee_21
+  - first:
+      213: -5852862415289224006
+    second: Cangaceiro_melee_22
+  - first:
+      213: -8718880643499965370
+    second: Cangaceiro_melee_23
+  - first:
+      213: -2968251555996183889
+    second: Cangaceiro_melee_24
+  - first:
+      213: -8365687105938367910
+    second: Cangaceiro_melee_25
+  - first:
+      213: -1070133470507046568
+    second: Cangaceiro_melee_26
+  - first:
+      213: -7865337801902721077
+    second: Cangaceiro_melee_27
+  - first:
+      213: 8996716021603667073
+    second: Cangaceiro_melee_28
+  - first:
+      213: 1946099382218777991
+    second: Cangaceiro_melee_29
+  - first:
+      213: -3920263725693863206
+    second: Cangaceiro_melee_30
+  - first:
+      213: 7089898389682011895
+    second: Cangaceiro_melee_31
+  - first:
+      213: -4977500705867152930
+    second: Cangaceiro_melee_32
+  - first:
+      213: -2454366717642354641
+    second: Cangaceiro_melee_33
+  - first:
+      213: -5068332874920429921
+    second: Cangaceiro_melee_34
+  - first:
+      213: 3386685413556944054
+    second: Cangaceiro_melee_35
+  - first:
+      213: -6961544794612726508
+    second: Cangaceiro_melee_36
+  - first:
+      213: 7834719278704079862
+    second: Cangaceiro_melee_37
+  - first:
+      213: 8823348767981844463
+    second: Cangaceiro_melee_38
+  - first:
+      213: 2562407084138539551
+    second: Cangaceiro_melee_39
+  - first:
+      213: -1507296621874952983
+    second: Cangaceiro_melee_40
+  - first:
+      213: 6847846362960207636
+    second: Cangaceiro_melee_41
+  - first:
+      213: -6019923139862433259
+    second: Cangaceiro_melee_42
+  - first:
+      213: -1431794136025471156
+    second: Cangaceiro_melee_43
+  - first:
+      213: 1992618221595840108
+    second: Cangaceiro_melee_44
+  - first:
+      213: -8036258087760738055
+    second: Cangaceiro_melee_45
+  - first:
+      213: -4067721656630174778
+    second: Cangaceiro_melee_46
+  - first:
+      213: 6448890572492121231
+    second: Cangaceiro_melee_47
+  - first:
+      213: -3776140808867157888
+    second: Cangaceiro_melee_48
+  - first:
+      213: -8338429399735031867
+    second: Cangaceiro_melee_49
+  - first:
+      213: -2125357993891600118
+    second: Cangaceiro_melee_50
+  - first:
+      213: -2144271109466227587
+    second: Cangaceiro_melee_51
+  - first:
+      213: -4327225588831713511
+    second: Cangaceiro_melee_52
+  - first:
+      213: 6404349652436580362
+    second: Cangaceiro_melee_53
+  - first:
+      213: 405574448467827765
+    second: Cangaceiro_melee_54
+  - first:
+      213: -8495923511584836294
+    second: Cangaceiro_melee_55
+  - first:
+      213: 1265169124921363928
+    second: Cangaceiro_melee_56
+  - first:
+      213: 5318628537989186133
+    second: Cangaceiro_melee_57
+  - first:
+      213: 1774257471354666459
+    second: Cangaceiro_melee_58
+  - first:
+      213: -7462930942579586927
+    second: Cangaceiro_melee_59
+  - first:
+      213: -1396942884270245452
+    second: Cangaceiro_melee_60
+  - first:
+      213: 5604329682642433349
+    second: Cangaceiro_melee_61
+  - first:
+      213: -4932754844558779578
+    second: Cangaceiro_melee_62
+  - first:
+      213: 1163428587250604976
+    second: Cangaceiro_melee_63
+  - first:
+      213: 8369544021742288709
+    second: Cangaceiro_melee_64
+  - first:
+      213: -5356814726770514008
+    second: Cangaceiro_melee_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cangaceiro_melee_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 555
+        width: 217
+        height: 426
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81817623ac2da1bb0800000000000000
+      internalID: -4964423873351706600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cangaceiro_melee_1
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 554
+        width: 233
+        height: 416
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1943c5a75a9f7c30800000000000000
+      internalID: 4359372665551800607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cangaceiro_melee_2
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 550
+        width: 227
+        height: 422
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f1de2f8cd9fe300800000000000000
+      internalID: 283618787942276990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cangaceiro_melee_3
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 552
+        width: 207
+        height: 405
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f62bdf3a93241e0800000000000000
+      internalID: -2215144690214080629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cangaceiro_melee_4
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 554
+        width: 218
+        height: 408
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c02985ad3400db20800000000000000
+      internalID: 3157028001603461320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cangaceiro_melee_5
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 32
+        width: 389
+        height: 380
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a45a437f2187bc50800000000000000
+      internalID: 6680950613025117347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cangaceiro_melee_6
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 190
+        width: 413
+        height: 336
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cbf4891ffb480940800000000000000
+      internalID: 5262539723599313856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cangaceiro_melee_7
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 86
+        width: 352
+        height: 372
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9ae3795dd856a50800000000000000
+      internalID: 6513768384566307299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cangaceiro_melee_8
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 88
+        width: 290
+        height: 336
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcbd91fde211c590800000000000000
+      internalID: -7655817078382936880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2d5beaec6773893a296397f85aa32dc4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cangaceiro_melee_0: -4964423873351706600
+      Cangaceiro_melee_1: 4359372665551800607
+      Cangaceiro_melee_10: -4868196270323499289
+      Cangaceiro_melee_11: 4409091790932212322
+      Cangaceiro_melee_12: 3094761848626343275
+      Cangaceiro_melee_13: -1347954050990724784
+      Cangaceiro_melee_14: 8655799653953852372
+      Cangaceiro_melee_15: 5889084594873957095
+      Cangaceiro_melee_16: 5294485876948435060
+      Cangaceiro_melee_17: 1416680039543416327
+      Cangaceiro_melee_18: -4758775342338885526
+      Cangaceiro_melee_19: 6551015022196434806
+      Cangaceiro_melee_2: 283618787942276990
+      Cangaceiro_melee_20: -5342412246905898224
+      Cangaceiro_melee_21: 1368459615889860981
+      Cangaceiro_melee_22: -5852862415289224006
+      Cangaceiro_melee_23: -8718880643499965370
+      Cangaceiro_melee_24: -2968251555996183889
+      Cangaceiro_melee_25: -8365687105938367910
+      Cangaceiro_melee_26: -1070133470507046568
+      Cangaceiro_melee_27: -7865337801902721077
+      Cangaceiro_melee_28: 8996716021603667073
+      Cangaceiro_melee_29: 1946099382218777991
+      Cangaceiro_melee_3: -2215144690214080629
+      Cangaceiro_melee_30: -3920263725693863206
+      Cangaceiro_melee_31: 7089898389682011895
+      Cangaceiro_melee_32: -4977500705867152930
+      Cangaceiro_melee_33: -2454366717642354641
+      Cangaceiro_melee_34: -5068332874920429921
+      Cangaceiro_melee_35: 3386685413556944054
+      Cangaceiro_melee_36: -6961544794612726508
+      Cangaceiro_melee_37: 7834719278704079862
+      Cangaceiro_melee_38: 8823348767981844463
+      Cangaceiro_melee_39: 2562407084138539551
+      Cangaceiro_melee_4: 3157028001603461320
+      Cangaceiro_melee_40: -1507296621874952983
+      Cangaceiro_melee_41: 6847846362960207636
+      Cangaceiro_melee_42: -6019923139862433259
+      Cangaceiro_melee_43: -1431794136025471156
+      Cangaceiro_melee_44: 1992618221595840108
+      Cangaceiro_melee_45: -8036258087760738055
+      Cangaceiro_melee_46: -4067721656630174778
+      Cangaceiro_melee_47: 6448890572492121231
+      Cangaceiro_melee_48: -3776140808867157888
+      Cangaceiro_melee_49: -8338429399735031867
+      Cangaceiro_melee_5: 6680950613025117347
+      Cangaceiro_melee_50: -2125357993891600118
+      Cangaceiro_melee_51: -2144271109466227587
+      Cangaceiro_melee_52: -4327225588831713511
+      Cangaceiro_melee_53: 6404349652436580362
+      Cangaceiro_melee_54: 405574448467827765
+      Cangaceiro_melee_55: -8495923511584836294
+      Cangaceiro_melee_56: 1265169124921363928
+      Cangaceiro_melee_57: 5318628537989186133
+      Cangaceiro_melee_58: 1774257471354666459
+      Cangaceiro_melee_59: -7462930942579586927
+      Cangaceiro_melee_6: 5262539723599313856
+      Cangaceiro_melee_60: -1396942884270245452
+      Cangaceiro_melee_61: 5604329682642433349
+      Cangaceiro_melee_62: -4932754844558779578
+      Cangaceiro_melee_63: 1163428587250604976
+      Cangaceiro_melee_64: 8369544021742288709
+      Cangaceiro_melee_65: -5356814726770514008
+      Cangaceiro_melee_7: 6513768384566307299
+      Cangaceiro_melee_8: -7655817078382936880
+      Cangaceiro_melee_9: 1988537214931237759
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

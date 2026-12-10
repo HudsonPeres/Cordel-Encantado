@@ -1,0 +1,310 @@
+fileFormatVersion: 2
+guid: 18ebed571136d4030991f839691616ac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8653267373799642315
+    second: Teobaldo_0
+  - first:
+      213: 8841965654698988498
+    second: Teobaldo_1
+  - first:
+      213: -2239466165627175034
+    second: Teobaldo_2
+  - first:
+      213: -8615552395433537808
+    second: Teobaldo_3
+  - first:
+      213: -1071212448006109938
+    second: Teobaldo_4
+  - first:
+      213: -7905730364789581861
+    second: Teobaldo_5
+  - first:
+      213: 8708099447024744577
+    second: Teobaldo_6
+  - first:
+      213: -2261963841959059431
+    second: Teobaldo_7
+  - first:
+      213: 1728071552793515991
+    second: Teobaldo_8
+  - first:
+      213: 8066012918599117454
+    second: Teobaldo_9
+  - first:
+      213: -4216423279555312288
+    second: Teobaldo_10
+  - first:
+      213: 396730537126509468
+    second: Teobaldo_11
+  - first:
+      213: 3842801809948148998
+    second: Teobaldo_12
+  - first:
+      213: -686495181998855349
+    second: Teobaldo_13
+  - first:
+      213: 973228180733947511
+    second: Teobaldo_14
+  - first:
+      213: -3436601144865430786
+    second: Teobaldo_15
+  - first:
+      213: -2062431535846671408
+    second: Teobaldo_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Teobaldo_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 773
+        width: 337
+        height: 251
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc41ec954d4961870800000000000000
+      internalID: 8653267373799642315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teobaldo_1
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 773
+        width: 345
+        height: 251
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3998c8ae8f4ba70800000000000000
+      internalID: 8841965654698988498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teobaldo_2
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 774
+        width: 331
+        height: 250
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f39473361dbe0e0800000000000000
+      internalID: -2239466165627175034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teobaldo_3
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 774
+        width: 374
+        height: 250
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe0b665eb86f6880800000000000000
+      internalID: -8615552395433537808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teobaldo_9
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 276
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8aefce830c30ff60800000000000000
+      internalID: 8066012918599117454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e88299948f8ffb835879ed7773bc0abd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Teobaldo_0: 8653267373799642315
+      Teobaldo_1: 8841965654698988498
+      Teobaldo_10: -4216423279555312288
+      Teobaldo_11: 396730537126509468
+      Teobaldo_12: 3842801809948148998
+      Teobaldo_13: -686495181998855349
+      Teobaldo_14: 973228180733947511
+      Teobaldo_15: -3436601144865430786
+      Teobaldo_16: -2062431535846671408
+      Teobaldo_2: -2239466165627175034
+      Teobaldo_3: -8615552395433537808
+      Teobaldo_4: -1071212448006109938
+      Teobaldo_5: -7905730364789581861
+      Teobaldo_6: 8708099447024744577
+      Teobaldo_7: -2261963841959059431
+      Teobaldo_8: 1728071552793515991
+      Teobaldo_9: 8066012918599117454
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

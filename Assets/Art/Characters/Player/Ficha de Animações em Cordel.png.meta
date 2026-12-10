@@ -1,0 +1,2661 @@
+fileFormatVersion: 2
+guid: 9abe9eada8d2bafd38262d7f8bbdcc47
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1376654066286256926
+    second: "Ficha de Anima\xE7\xF5es em Cordel_0"
+  - first:
+      213: -6045211743342483280
+    second: "Ficha de Anima\xE7\xF5es em Cordel_1"
+  - first:
+      213: 552594915595434946
+    second: "Ficha de Anima\xE7\xF5es em Cordel_2"
+  - first:
+      213: 8957880127940489812
+    second: "Ficha de Anima\xE7\xF5es em Cordel_3"
+  - first:
+      213: 8788476583220780531
+    second: "Ficha de Anima\xE7\xF5es em Cordel_4"
+  - first:
+      213: -5854503413325851327
+    second: "Ficha de Anima\xE7\xF5es em Cordel_5"
+  - first:
+      213: 1184253679528029723
+    second: "Ficha de Anima\xE7\xF5es em Cordel_6"
+  - first:
+      213: 5397816120733057558
+    second: "Ficha de Anima\xE7\xF5es em Cordel_7"
+  - first:
+      213: 4564128122649335524
+    second: "Ficha de Anima\xE7\xF5es em Cordel_8"
+  - first:
+      213: -3062216211984317552
+    second: "Ficha de Anima\xE7\xF5es em Cordel_9"
+  - first:
+      213: 9193330872546005325
+    second: "Ficha de Anima\xE7\xF5es em Cordel_10"
+  - first:
+      213: -4448521003260353657
+    second: "Ficha de Anima\xE7\xF5es em Cordel_11"
+  - first:
+      213: 3291648202280891879
+    second: "Ficha de Anima\xE7\xF5es em Cordel_12"
+  - first:
+      213: 8736873855692341260
+    second: "Ficha de Anima\xE7\xF5es em Cordel_13"
+  - first:
+      213: 7350935607918470109
+    second: "Ficha de Anima\xE7\xF5es em Cordel_14"
+  - first:
+      213: 470651004429774095
+    second: "Ficha de Anima\xE7\xF5es em Cordel_15"
+  - first:
+      213: 7852571697211435439
+    second: "Ficha de Anima\xE7\xF5es em Cordel_16"
+  - first:
+      213: -7656796338569919260
+    second: "Ficha de Anima\xE7\xF5es em Cordel_17"
+  - first:
+      213: 2939927936508645428
+    second: "Ficha de Anima\xE7\xF5es em Cordel_18"
+  - first:
+      213: -8834470457404614256
+    second: "Ficha de Anima\xE7\xF5es em Cordel_19"
+  - first:
+      213: -6694904057140741668
+    second: "Ficha de Anima\xE7\xF5es em Cordel_20"
+  - first:
+      213: -5016181751658226547
+    second: "Ficha de Anima\xE7\xF5es em Cordel_21"
+  - first:
+      213: -6420423162228352794
+    second: "Ficha de Anima\xE7\xF5es em Cordel_22"
+  - first:
+      213: 6060019428938590833
+    second: "Ficha de Anima\xE7\xF5es em Cordel_23"
+  - first:
+      213: 6951703225296022834
+    second: "Ficha de Anima\xE7\xF5es em Cordel_24"
+  - first:
+      213: -3146985678940645107
+    second: "Ficha de Anima\xE7\xF5es em Cordel_25"
+  - first:
+      213: 2661370083337232505
+    second: "Ficha de Anima\xE7\xF5es em Cordel_26"
+  - first:
+      213: -8006472732932608793
+    second: "Ficha de Anima\xE7\xF5es em Cordel_27"
+  - first:
+      213: -2368341009269489466
+    second: "Ficha de Anima\xE7\xF5es em Cordel_28"
+  - first:
+      213: 3800509606406706768
+    second: "Ficha de Anima\xE7\xF5es em Cordel_29"
+  - first:
+      213: -4976972041532154281
+    second: "Ficha de Anima\xE7\xF5es em Cordel_30"
+  - first:
+      213: -1585287433677546979
+    second: "Ficha de Anima\xE7\xF5es em Cordel_31"
+  - first:
+      213: 5236286805955719388
+    second: "Ficha de Anima\xE7\xF5es em Cordel_32"
+  - first:
+      213: 6494476894718368542
+    second: "Ficha de Anima\xE7\xF5es em Cordel_33"
+  - first:
+      213: 7194372287220606737
+    second: "Ficha de Anima\xE7\xF5es em Cordel_34"
+  - first:
+      213: -7593534058464428607
+    second: "Ficha de Anima\xE7\xF5es em Cordel_35"
+  - first:
+      213: 7950226666896243570
+    second: "Ficha de Anima\xE7\xF5es em Cordel_36"
+  - first:
+      213: -6467151416729041431
+    second: "Ficha de Anima\xE7\xF5es em Cordel_37"
+  - first:
+      213: -7249398975057455972
+    second: "Ficha de Anima\xE7\xF5es em Cordel_38"
+  - first:
+      213: 8455253002970168513
+    second: "Ficha de Anima\xE7\xF5es em Cordel_39"
+  - first:
+      213: 8741002456194887601
+    second: "Ficha de Anima\xE7\xF5es em Cordel_40"
+  - first:
+      213: 8083563604869280518
+    second: "Ficha de Anima\xE7\xF5es em Cordel_41"
+  - first:
+      213: -3518923044215479784
+    second: "Ficha de Anima\xE7\xF5es em Cordel_42"
+  - first:
+      213: -7732570407884696002
+    second: "Ficha de Anima\xE7\xF5es em Cordel_43"
+  - first:
+      213: 8635495661699116018
+    second: "Ficha de Anima\xE7\xF5es em Cordel_44"
+  - first:
+      213: 7414270108861806299
+    second: "Ficha de Anima\xE7\xF5es em Cordel_45"
+  - first:
+      213: -1421867207311118098
+    second: "Ficha de Anima\xE7\xF5es em Cordel_46"
+  - first:
+      213: -2654104735183294262
+    second: "Ficha de Anima\xE7\xF5es em Cordel_47"
+  - first:
+      213: -3138007497851097292
+    second: "Ficha de Anima\xE7\xF5es em Cordel_48"
+  - first:
+      213: -2116196751082216995
+    second: "Ficha de Anima\xE7\xF5es em Cordel_49"
+  - first:
+      213: 7738834658886736522
+    second: "Ficha de Anima\xE7\xF5es em Cordel_50"
+  - first:
+      213: -1585290133198553944
+    second: "Ficha de Anima\xE7\xF5es em Cordel_51"
+  - first:
+      213: 2178228331969527796
+    second: "Ficha de Anima\xE7\xF5es em Cordel_52"
+  - first:
+      213: 5476101757780029635
+    second: "Ficha de Anima\xE7\xF5es em Cordel_53"
+  - first:
+      213: -7419341830523774269
+    second: "Ficha de Anima\xE7\xF5es em Cordel_54"
+  - first:
+      213: 8263520555645783057
+    second: "Ficha de Anima\xE7\xF5es em Cordel_55"
+  - first:
+      213: 5150908156116682548
+    second: "Ficha de Anima\xE7\xF5es em Cordel_56"
+  - first:
+      213: 1903904541783702486
+    second: "Ficha de Anima\xE7\xF5es em Cordel_57"
+  - first:
+      213: -7189508538521672324
+    second: "Ficha de Anima\xE7\xF5es em Cordel_58"
+  - first:
+      213: -1445149332784944704
+    second: "Ficha de Anima\xE7\xF5es em Cordel_59"
+  - first:
+      213: 8603338459224014192
+    second: "Ficha de Anima\xE7\xF5es em Cordel_60"
+  - first:
+      213: -9038624932799829049
+    second: "Ficha de Anima\xE7\xF5es em Cordel_61"
+  - first:
+      213: -745898915141590343
+    second: "Ficha de Anima\xE7\xF5es em Cordel_62"
+  - first:
+      213: -7665036019192159824
+    second: "Ficha de Anima\xE7\xF5es em Cordel_63"
+  - first:
+      213: -1578056579917720046
+    second: "Ficha de Anima\xE7\xF5es em Cordel_64"
+  - first:
+      213: 4580007519343958379
+    second: "Ficha de Anima\xE7\xF5es em Cordel_65"
+  - first:
+      213: -2792246888899732347
+    second: "Ficha de Anima\xE7\xF5es em Cordel_66"
+  - first:
+      213: 8625623594795199155
+    second: "Ficha de Anima\xE7\xF5es em Cordel_67"
+  - first:
+      213: 1733627613665230636
+    second: "Ficha de Anima\xE7\xF5es em Cordel_68"
+  - first:
+      213: 1908850904950237601
+    second: "Ficha de Anima\xE7\xF5es em Cordel_69"
+  - first:
+      213: -4991094502485347342
+    second: "Ficha de Anima\xE7\xF5es em Cordel_70"
+  - first:
+      213: -9098949965301814999
+    second: "Ficha de Anima\xE7\xF5es em Cordel_71"
+  - first:
+      213: 3355057232843538742
+    second: "Ficha de Anima\xE7\xF5es em Cordel_72"
+  - first:
+      213: 2711758563924833726
+    second: "Ficha de Anima\xE7\xF5es em Cordel_73"
+  - first:
+      213: -6808657047022228993
+    second: "Ficha de Anima\xE7\xF5es em Cordel_74"
+  - first:
+      213: 5718981325302819161
+    second: "Ficha de Anima\xE7\xF5es em Cordel_75"
+  - first:
+      213: 1430538336808739247
+    second: "Ficha de Anima\xE7\xF5es em Cordel_76"
+  - first:
+      213: 6556002866799987421
+    second: "Ficha de Anima\xE7\xF5es em Cordel_77"
+  - first:
+      213: 1312746688695848907
+    second: "Ficha de Anima\xE7\xF5es em Cordel_78"
+  - first:
+      213: 4481347718341074071
+    second: "Ficha de Anima\xE7\xF5es em Cordel_79"
+  - first:
+      213: -5490093947743088245
+    second: "Ficha de Anima\xE7\xF5es em Cordel_80"
+  - first:
+      213: 7670390210161091424
+    second: "Ficha de Anima\xE7\xF5es em Cordel_81"
+  - first:
+      213: 5882608991084272372
+    second: "Ficha de Anima\xE7\xF5es em Cordel_82"
+  - first:
+      213: 7098533334193700256
+    second: "Ficha de Anima\xE7\xF5es em Cordel_83"
+  - first:
+      213: 8529131584555504050
+    second: "Ficha de Anima\xE7\xF5es em Cordel_84"
+  - first:
+      213: -3419288253193855842
+    second: "Ficha de Anima\xE7\xF5es em Cordel_85"
+  - first:
+      213: -357942429553273706
+    second: "Ficha de Anima\xE7\xF5es em Cordel_86"
+  - first:
+      213: -3995672747237631849
+    second: "Ficha de Anima\xE7\xF5es em Cordel_87"
+  - first:
+      213: -9076323099747635703
+    second: "Ficha de Anima\xE7\xF5es em Cordel_88"
+  - first:
+      213: -5774859780585528693
+    second: "Ficha de Anima\xE7\xF5es em Cordel_89"
+  - first:
+      213: -368655732681835378
+    second: "Ficha de Anima\xE7\xF5es em Cordel_90"
+  - first:
+      213: -4229066340755016489
+    second: "Ficha de Anima\xE7\xF5es em Cordel_91"
+  - first:
+      213: 3733913041948195651
+    second: "Ficha de Anima\xE7\xF5es em Cordel_92"
+  - first:
+      213: -1581162717843797897
+    second: "Ficha de Anima\xE7\xF5es em Cordel_93"
+  - first:
+      213: 8552881121386366841
+    second: "Ficha de Anima\xE7\xF5es em Cordel_94"
+  - first:
+      213: -8911250303213568849
+    second: "Ficha de Anima\xE7\xF5es em Cordel_95"
+  - first:
+      213: 6526918216581916402
+    second: "Ficha de Anima\xE7\xF5es em Cordel_96"
+  - first:
+      213: 6625907039209049167
+    second: "Ficha de Anima\xE7\xF5es em Cordel_97"
+  - first:
+      213: -7277820705993983131
+    second: "Ficha de Anima\xE7\xF5es em Cordel_98"
+  - first:
+      213: 936054838487848682
+    second: "Ficha de Anima\xE7\xF5es em Cordel_99"
+  - first:
+      213: 4831604377791571444
+    second: "Ficha de Anima\xE7\xF5es em Cordel_100"
+  - first:
+      213: 5667008335153805910
+    second: "Ficha de Anima\xE7\xF5es em Cordel_101"
+  - first:
+      213: -2506910422844365181
+    second: "Ficha de Anima\xE7\xF5es em Cordel_102"
+  - first:
+      213: -7866166506237306497
+    second: "Ficha de Anima\xE7\xF5es em Cordel_103"
+  - first:
+      213: 1734938477567216527
+    second: "Ficha de Anima\xE7\xF5es em Cordel_104"
+  - first:
+      213: 3103772587151732217
+    second: "Ficha de Anima\xE7\xF5es em Cordel_105"
+  - first:
+      213: 373573166664147883
+    second: "Ficha de Anima\xE7\xF5es em Cordel_106"
+  - first:
+      213: 1496865882153929241
+    second: "Ficha de Anima\xE7\xF5es em Cordel_107"
+  - first:
+      213: 4599052254320163019
+    second: "Ficha de Anima\xE7\xF5es em Cordel_108"
+  - first:
+      213: -4990176612066746453
+    second: "Ficha de Anima\xE7\xF5es em Cordel_109"
+  - first:
+      213: -8250044175142659352
+    second: "Ficha de Anima\xE7\xF5es em Cordel_110"
+  - first:
+      213: 3061807037812246172
+    second: "Ficha de Anima\xE7\xF5es em Cordel_111"
+  - first:
+      213: -8012964301484381962
+    second: "Ficha de Anima\xE7\xF5es em Cordel_112"
+  - first:
+      213: 8491852947650234691
+    second: "Ficha de Anima\xE7\xF5es em Cordel_113"
+  - first:
+      213: -9191942505215586214
+    second: "Ficha de Anima\xE7\xF5es em Cordel_114"
+  - first:
+      213: 6439242636277509520
+    second: "Ficha de Anima\xE7\xF5es em Cordel_115"
+  - first:
+      213: -6415656525065374571
+    second: "Ficha de Anima\xE7\xF5es em Cordel_116"
+  - first:
+      213: 1330476533443547326
+    second: "Ficha de Anima\xE7\xF5es em Cordel_117"
+  - first:
+      213: -7896170728217662891
+    second: "Ficha de Anima\xE7\xF5es em Cordel_118"
+  - first:
+      213: 8573896398526669919
+    second: "Ficha de Anima\xE7\xF5es em Cordel_119"
+  - first:
+      213: -1619256898657787613
+    second: "Ficha de Anima\xE7\xF5es em Cordel_120"
+  - first:
+      213: 827702212395072586
+    second: "Ficha de Anima\xE7\xF5es em Cordel_121"
+  - first:
+      213: -5870947316311322633
+    second: "Ficha de Anima\xE7\xF5es em Cordel_122"
+  - first:
+      213: 7188846362813069810
+    second: "Ficha de Anima\xE7\xF5es em Cordel_123"
+  - first:
+      213: -4005384368975371398
+    second: "Ficha de Anima\xE7\xF5es em Cordel_124"
+  - first:
+      213: -6660410758603379113
+    second: "Ficha de Anima\xE7\xF5es em Cordel_125"
+  - first:
+      213: 3022731921124423366
+    second: "Ficha de Anima\xE7\xF5es em Cordel_126"
+  - first:
+      213: 1403180198010884766
+    second: "Ficha de Anima\xE7\xF5es em Cordel_127"
+  - first:
+      213: 5825166310662863559
+    second: "Ficha de Anima\xE7\xF5es em Cordel_128"
+  - first:
+      213: -8853044269632419846
+    second: "Ficha de Anima\xE7\xF5es em Cordel_129"
+  - first:
+      213: -5963117639613972043
+    second: "Ficha de Anima\xE7\xF5es em Cordel_130"
+  - first:
+      213: -7754262856283822778
+    second: "Ficha de Anima\xE7\xF5es em Cordel_131"
+  - first:
+      213: -4973845698768993341
+    second: "Ficha de Anima\xE7\xF5es em Cordel_132"
+  - first:
+      213: -7139401978698706570
+    second: "Ficha de Anima\xE7\xF5es em Cordel_133"
+  - first:
+      213: 6161577946000112714
+    second: "Ficha de Anima\xE7\xF5es em Cordel_134"
+  - first:
+      213: 8064136368341994090
+    second: "Ficha de Anima\xE7\xF5es em Cordel_135"
+  - first:
+      213: -1598904613976376912
+    second: "Ficha de Anima\xE7\xF5es em Cordel_136"
+  - first:
+      213: -8131722521704839395
+    second: "Ficha de Anima\xE7\xF5es em Cordel_137"
+  - first:
+      213: -1556566921782034145
+    second: "Ficha de Anima\xE7\xF5es em Cordel_138"
+  - first:
+      213: -1968661125636123813
+    second: "Ficha de Anima\xE7\xF5es em Cordel_139"
+  - first:
+      213: 8858544378078596140
+    second: "Ficha de Anima\xE7\xF5es em Cordel_140"
+  - first:
+      213: 3465082558109473450
+    second: "Ficha de Anima\xE7\xF5es em Cordel_141"
+  - first:
+      213: -7097881472473081982
+    second: "Ficha de Anima\xE7\xF5es em Cordel_142"
+  - first:
+      213: 7287424629115808629
+    second: "Ficha de Anima\xE7\xF5es em Cordel_143"
+  - first:
+      213: -3659412918456624228
+    second: "Ficha de Anima\xE7\xF5es em Cordel_144"
+  - first:
+      213: -5527455227675745794
+    second: "Ficha de Anima\xE7\xF5es em Cordel_145"
+  - first:
+      213: -8405232481203001294
+    second: "Ficha de Anima\xE7\xF5es em Cordel_146"
+  - first:
+      213: 629251240237902619
+    second: "Ficha de Anima\xE7\xF5es em Cordel_147"
+  - first:
+      213: -1460202396754059373
+    second: "Ficha de Anima\xE7\xF5es em Cordel_148"
+  - first:
+      213: 7722640146823709764
+    second: "Ficha de Anima\xE7\xF5es em Cordel_149"
+  - first:
+      213: 5310944599169887838
+    second: "Ficha de Anima\xE7\xF5es em Cordel_150"
+  - first:
+      213: -962956517264539177
+    second: "Ficha de Anima\xE7\xF5es em Cordel_151"
+  - first:
+      213: -5461542856479871348
+    second: "Ficha de Anima\xE7\xF5es em Cordel_152"
+  - first:
+      213: -213934001132640768
+    second: "Ficha de Anima\xE7\xF5es em Cordel_153"
+  - first:
+      213: 7849036690987523301
+    second: "Ficha de Anima\xE7\xF5es em Cordel_154"
+  - first:
+      213: 8502501567748188183
+    second: "Ficha de Anima\xE7\xF5es em Cordel_155"
+  - first:
+      213: -8148105407440593112
+    second: "Ficha de Anima\xE7\xF5es em Cordel_156"
+  - first:
+      213: 3552075903460168063
+    second: "Ficha de Anima\xE7\xF5es em Cordel_157"
+  - first:
+      213: 5523445601578294417
+    second: "Ficha de Anima\xE7\xF5es em Cordel_158"
+  - first:
+      213: 9179450664126885634
+    second: "Ficha de Anima\xE7\xF5es em Cordel_159"
+  - first:
+      213: -6486254867799749911
+    second: "Ficha de Anima\xE7\xF5es em Cordel_160"
+  - first:
+      213: 148164403158586940
+    second: "Ficha de Anima\xE7\xF5es em Cordel_161"
+  - first:
+      213: 6276716493237407247
+    second: "Ficha de Anima\xE7\xF5es em Cordel_162"
+  - first:
+      213: 3504795305234100886
+    second: "Ficha de Anima\xE7\xF5es em Cordel_163"
+  - first:
+      213: -1145767739080308195
+    second: "Ficha de Anima\xE7\xF5es em Cordel_164"
+  - first:
+      213: -3362722864317263247
+    second: "Ficha de Anima\xE7\xF5es em Cordel_165"
+  - first:
+      213: 1312567745175230608
+    second: "Ficha de Anima\xE7\xF5es em Cordel_166"
+  - first:
+      213: 6983870783276956024
+    second: "Ficha de Anima\xE7\xF5es em Cordel_167"
+  - first:
+      213: 5434203302882779986
+    second: "Ficha de Anima\xE7\xF5es em Cordel_168"
+  - first:
+      213: -1496214814778739198
+    second: "Ficha de Anima\xE7\xF5es em Cordel_169"
+  - first:
+      213: -9124472822748116528
+    second: "Ficha de Anima\xE7\xF5es em Cordel_170"
+  - first:
+      213: -7214305984049935343
+    second: "Ficha de Anima\xE7\xF5es em Cordel_171"
+  - first:
+      213: -515720050991990052
+    second: "Ficha de Anima\xE7\xF5es em Cordel_172"
+  - first:
+      213: 2037709482992863058
+    second: "Ficha de Anima\xE7\xF5es em Cordel_173"
+  - first:
+      213: 501160483845275401
+    second: "Ficha de Anima\xE7\xF5es em Cordel_174"
+  - first:
+      213: 1864398996126721532
+    second: "Ficha de Anima\xE7\xF5es em Cordel_175"
+  - first:
+      213: -4797982606018738634
+    second: "Ficha de Anima\xE7\xF5es em Cordel_176"
+  - first:
+      213: 8886026194024185356
+    second: "Ficha de Anima\xE7\xF5es em Cordel_177"
+  - first:
+      213: 3363524757892150653
+    second: "Ficha de Anima\xE7\xF5es em Cordel_178"
+  - first:
+      213: -5163307586014245280
+    second: "Ficha de Anima\xE7\xF5es em Cordel_179"
+  - first:
+      213: 4958205567881852620
+    second: "Ficha de Anima\xE7\xF5es em Cordel_180"
+  - first:
+      213: -3852919728391375607
+    second: "Ficha de Anima\xE7\xF5es em Cordel_181"
+  - first:
+      213: -8857098583596525612
+    second: "Ficha de Anima\xE7\xF5es em Cordel_182"
+  - first:
+      213: -166847508743240655
+    second: "Ficha de Anima\xE7\xF5es em Cordel_183"
+  - first:
+      213: -5162732773916358026
+    second: "Ficha de Anima\xE7\xF5es em Cordel_184"
+  - first:
+      213: -7400120322353021065
+    second: "Ficha de Anima\xE7\xF5es em Cordel_185"
+  - first:
+      213: -6582879276616556474
+    second: "Ficha de Anima\xE7\xF5es em Cordel_186"
+  - first:
+      213: 6230230331953285345
+    second: "Ficha de Anima\xE7\xF5es em Cordel_187"
+  - first:
+      213: -4793185894970340673
+    second: "Ficha de Anima\xE7\xF5es em Cordel_188"
+  - first:
+      213: 5864250100620247635
+    second: "Ficha de Anima\xE7\xF5es em Cordel_189"
+  - first:
+      213: -3577872586155767910
+    second: "Ficha de Anima\xE7\xF5es em Cordel_190"
+  - first:
+      213: 5382766248610335688
+    second: "Ficha de Anima\xE7\xF5es em Cordel_191"
+  - first:
+      213: 6789963601748017618
+    second: "Ficha de Anima\xE7\xF5es em Cordel_192"
+  - first:
+      213: -4545285119107328718
+    second: "Ficha de Anima\xE7\xF5es em Cordel_193"
+  - first:
+      213: -6346052238384462473
+    second: "Ficha de Anima\xE7\xF5es em Cordel_194"
+  - first:
+      213: -3137826366622213138
+    second: "Ficha de Anima\xE7\xF5es em Cordel_195"
+  - first:
+      213: 2881232005218785634
+    second: "Ficha de Anima\xE7\xF5es em Cordel_196"
+  - first:
+      213: 6745817899448583818
+    second: "Ficha de Anima\xE7\xF5es em Cordel_197"
+  - first:
+      213: 9151488518781553917
+    second: "Ficha de Anima\xE7\xF5es em Cordel_198"
+  - first:
+      213: 5148687969107725934
+    second: "Ficha de Anima\xE7\xF5es em Cordel_199"
+  - first:
+      213: -3450170536581627320
+    second: "Ficha de Anima\xE7\xF5es em Cordel_200"
+  - first:
+      213: 903057113593141716
+    second: "Ficha de Anima\xE7\xF5es em Cordel_201"
+  - first:
+      213: 509753534061128877
+    second: "Ficha de Anima\xE7\xF5es em Cordel_202"
+  - first:
+      213: 5943454179183523069
+    second: "Ficha de Anima\xE7\xF5es em Cordel_203"
+  - first:
+      213: -4780744436254614713
+    second: "Ficha de Anima\xE7\xF5es em Cordel_204"
+  - first:
+      213: 3703331906478978395
+    second: "Ficha de Anima\xE7\xF5es em Cordel_205"
+  - first:
+      213: 4790884740870349466
+    second: "Ficha de Anima\xE7\xF5es em Cordel_206"
+  - first:
+      213: -4441216164957270463
+    second: "Ficha de Anima\xE7\xF5es em Cordel_207"
+  - first:
+      213: -44287524635457640
+    second: "Ficha de Anima\xE7\xF5es em Cordel_208"
+  - first:
+      213: 6742858111308339858
+    second: "Ficha de Anima\xE7\xF5es em Cordel_209"
+  - first:
+      213: 754062995895362248
+    second: "Ficha de Anima\xE7\xF5es em Cordel_210"
+  - first:
+      213: 5572073580604616665
+    second: "Ficha de Anima\xE7\xF5es em Cordel_211"
+  - first:
+      213: -4222138301462918683
+    second: "Ficha de Anima\xE7\xF5es em Cordel_212"
+  - first:
+      213: 756266780957374901
+    second: "Ficha de Anima\xE7\xF5es em Cordel_213"
+  - first:
+      213: -1939815218359065077
+    second: "Ficha de Anima\xE7\xF5es em Cordel_214"
+  - first:
+      213: 3542960634389239563
+    second: "Ficha de Anima\xE7\xF5es em Cordel_215"
+  - first:
+      213: -2911723148705617224
+    second: "Ficha de Anima\xE7\xF5es em Cordel_216"
+  - first:
+      213: 4512455152505935998
+    second: "Ficha de Anima\xE7\xF5es em Cordel_217"
+  - first:
+      213: 888007837366628824
+    second: "Ficha de Anima\xE7\xF5es em Cordel_218"
+  - first:
+      213: 1062304145021755445
+    second: "Ficha de Anima\xE7\xF5es em Cordel_219"
+  - first:
+      213: -2341608197289916305
+    second: "Ficha de Anima\xE7\xF5es em Cordel_220"
+  - first:
+      213: 2866008238248604868
+    second: "Ficha de Anima\xE7\xF5es em Cordel_221"
+  - first:
+      213: 1993413271893669755
+    second: "Ficha de Anima\xE7\xF5es em Cordel_222"
+  - first:
+      213: -8032742357054386124
+    second: "Ficha de Anima\xE7\xF5es em Cordel_223"
+  - first:
+      213: 2773338186860148733
+    second: "Ficha de Anima\xE7\xF5es em Cordel_224"
+  - first:
+      213: 6934693021680937890
+    second: "Ficha de Anima\xE7\xF5es em Cordel_225"
+  - first:
+      213: -4048800369917455843
+    second: "Ficha de Anima\xE7\xF5es em Cordel_226"
+  - first:
+      213: 7128937661368762638
+    second: "Ficha de Anima\xE7\xF5es em Cordel_227"
+  - first:
+      213: -1664609062280594752
+    second: "Ficha de Anima\xE7\xF5es em Cordel_228"
+  - first:
+      213: -227359617636542667
+    second: "Ficha de Anima\xE7\xF5es em Cordel_229"
+  - first:
+      213: -5074422683560441743
+    second: "Ficha de Anima\xE7\xF5es em Cordel_230"
+  - first:
+      213: -8917174800448360579
+    second: "Ficha de Anima\xE7\xF5es em Cordel_231"
+  - first:
+      213: -7430277208688421313
+    second: "Ficha de Anima\xE7\xF5es em Cordel_232"
+  - first:
+      213: 2341501743099774759
+    second: "Ficha de Anima\xE7\xF5es em Cordel_233"
+  - first:
+      213: 6366481194230193717
+    second: "Ficha de Anima\xE7\xF5es em Cordel_234"
+  - first:
+      213: -8985935949249266466
+    second: "Ficha de Anima\xE7\xF5es em Cordel_235"
+  - first:
+      213: 5341408377726703798
+    second: "Ficha de Anima\xE7\xF5es em Cordel_236"
+  - first:
+      213: 3845774406764999516
+    second: "Ficha de Anima\xE7\xF5es em Cordel_237"
+  - first:
+      213: -9174314523146062513
+    second: "Ficha de Anima\xE7\xF5es em Cordel_238"
+  - first:
+      213: -5464545813914834756
+    second: "Ficha de Anima\xE7\xF5es em Cordel_239"
+  - first:
+      213: 7147540317247947316
+    second: "Ficha de Anima\xE7\xF5es em Cordel_240"
+  - first:
+      213: -7517047573753060359
+    second: "Ficha de Anima\xE7\xF5es em Cordel_241"
+  - first:
+      213: 7883313641443219793
+    second: "Ficha de Anima\xE7\xF5es em Cordel_242"
+  - first:
+      213: -8447680493853759177
+    second: "Ficha de Anima\xE7\xF5es em Cordel_243"
+  - first:
+      213: 5129816876429216382
+    second: "Ficha de Anima\xE7\xF5es em Cordel_244"
+  - first:
+      213: -5979993766459110892
+    second: "Ficha de Anima\xE7\xF5es em Cordel_245"
+  - first:
+      213: -5995433736388588687
+    second: "Ficha de Anima\xE7\xF5es em Cordel_246"
+  - first:
+      213: -4265265891400269104
+    second: "Ficha de Anima\xE7\xF5es em Cordel_247"
+  - first:
+      213: 5527494024399743902
+    second: "Ficha de Anima\xE7\xF5es em Cordel_248"
+  - first:
+      213: 4057012396193466093
+    second: "Ficha de Anima\xE7\xF5es em Cordel_249"
+  - first:
+      213: 5578137072057539956
+    second: "Ficha de Anima\xE7\xF5es em Cordel_250"
+  - first:
+      213: -8724784373161490354
+    second: "Ficha de Anima\xE7\xF5es em Cordel_251"
+  - first:
+      213: -5472195466750697231
+    second: "Ficha de Anima\xE7\xF5es em Cordel_252"
+  - first:
+      213: 8817697014705572789
+    second: "Ficha de Anima\xE7\xF5es em Cordel_253"
+  - first:
+      213: 6802202636311073130
+    second: "Ficha de Anima\xE7\xF5es em Cordel_254"
+  - first:
+      213: 5853779681779954548
+    second: "Ficha de Anima\xE7\xF5es em Cordel_255"
+  - first:
+      213: 2839612020942824272
+    second: "Ficha de Anima\xE7\xF5es em Cordel_256"
+  - first:
+      213: 793784221068793562
+    second: "Ficha de Anima\xE7\xF5es em Cordel_257"
+  - first:
+      213: -221677926696518327
+    second: "Ficha de Anima\xE7\xF5es em Cordel_258"
+  - first:
+      213: 5316353845348499849
+    second: "Ficha de Anima\xE7\xF5es em Cordel_259"
+  - first:
+      213: 9140560950823067303
+    second: "Ficha de Anima\xE7\xF5es em Cordel_260"
+  - first:
+      213: 364326668341556736
+    second: "Ficha de Anima\xE7\xF5es em Cordel_261"
+  - first:
+      213: 6547703817680082997
+    second: "Ficha de Anima\xE7\xF5es em Cordel_262"
+  - first:
+      213: -4003362547004861016
+    second: "Ficha de Anima\xE7\xF5es em Cordel_263"
+  - first:
+      213: -7561777513270690631
+    second: "Ficha de Anima\xE7\xF5es em Cordel_264"
+  - first:
+      213: -4707371434027597007
+    second: "Ficha de Anima\xE7\xF5es em Cordel_265"
+  - first:
+      213: 4798534382746199077
+    second: "Ficha de Anima\xE7\xF5es em Cordel_266"
+  - first:
+      213: 331985816849332674
+    second: "Ficha de Anima\xE7\xF5es em Cordel_267"
+  - first:
+      213: -8891621391193103669
+    second: "Ficha de Anima\xE7\xF5es em Cordel_268"
+  - first:
+      213: 8114225116328046201
+    second: "Ficha de Anima\xE7\xF5es em Cordel_269"
+  - first:
+      213: 6714930297129054333
+    second: "Ficha de Anima\xE7\xF5es em Cordel_270"
+  - first:
+      213: -6890131582302070535
+    second: "Ficha de Anima\xE7\xF5es em Cordel_271"
+  - first:
+      213: 5364377070696396530
+    second: "Ficha de Anima\xE7\xF5es em Cordel_272"
+  - first:
+      213: -5078996897757849571
+    second: "Ficha de Anima\xE7\xF5es em Cordel_273"
+  - first:
+      213: 6795092608799735428
+    second: "Ficha de Anima\xE7\xF5es em Cordel_274"
+  - first:
+      213: 9221229800144462323
+    second: "Ficha de Anima\xE7\xF5es em Cordel_275"
+  - first:
+      213: 3516876421569801040
+    second: "Ficha de Anima\xE7\xF5es em Cordel_276"
+  - first:
+      213: -3620929150987605924
+    second: "Ficha de Anima\xE7\xF5es em Cordel_277"
+  - first:
+      213: 1541389084141780974
+    second: "Ficha de Anima\xE7\xF5es em Cordel_278"
+  - first:
+      213: -6969922113770656216
+    second: "Ficha de Anima\xE7\xF5es em Cordel_279"
+  - first:
+      213: 3900956567314431164
+    second: "Ficha de Anima\xE7\xF5es em Cordel_280"
+  - first:
+      213: -3317103187697492018
+    second: "Ficha de Anima\xE7\xF5es em Cordel_281"
+  - first:
+      213: 1544137833871210790
+    second: "Ficha de Anima\xE7\xF5es em Cordel_282"
+  - first:
+      213: 3571535534089515643
+    second: "Ficha de Anima\xE7\xF5es em Cordel_283"
+  - first:
+      213: 1025726338046542987
+    second: "Ficha de Anima\xE7\xF5es em Cordel_284"
+  - first:
+      213: -5586251913349933386
+    second: "Ficha de Anima\xE7\xF5es em Cordel_285"
+  - first:
+      213: -6049647399503444565
+    second: "Ficha de Anima\xE7\xF5es em Cordel_286"
+  - first:
+      213: 3803127445012727530
+    second: "Ficha de Anima\xE7\xF5es em Cordel_287"
+  - first:
+      213: -906343129059576068
+    second: "Ficha de Anima\xE7\xF5es em Cordel_288"
+  - first:
+      213: 8028319695339890814
+    second: "Ficha de Anima\xE7\xF5es em Cordel_289"
+  - first:
+      213: -5490603215300363535
+    second: "Ficha de Anima\xE7\xF5es em Cordel_290"
+  - first:
+      213: 6046713087716212730
+    second: "Ficha de Anima\xE7\xF5es em Cordel_291"
+  - first:
+      213: -4782344297646731059
+    second: "Ficha de Anima\xE7\xF5es em Cordel_292"
+  - first:
+      213: 8174255836654781189
+    second: "Ficha de Anima\xE7\xF5es em Cordel_293"
+  - first:
+      213: -6829405536173431969
+    second: "Ficha de Anima\xE7\xF5es em Cordel_294"
+  - first:
+      213: 2034172200055869833
+    second: "Ficha de Anima\xE7\xF5es em Cordel_295"
+  - first:
+      213: 2668527503548897938
+    second: "Ficha de Anima\xE7\xF5es em Cordel_296"
+  - first:
+      213: -5374696915029078760
+    second: "Ficha de Anima\xE7\xF5es em Cordel_297"
+  - first:
+      213: 6307184867192056518
+    second: "Ficha de Anima\xE7\xF5es em Cordel_298"
+  - first:
+      213: 7097432766628722984
+    second: "Ficha de Anima\xE7\xF5es em Cordel_299"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_0"
+      rect:
+        serializedVersion: 2
+        x: 4261
+        y: 4607
+        width: 407
+        height: 521
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13e697549bda1310800000000000000
+      internalID: 1376654066286256926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_1"
+      rect:
+        serializedVersion: 2
+        x: 5010
+        y: 4434
+        width: 449
+        height: 519
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b82d06c2f71b1ca0800000000000000
+      internalID: -6045211743342483280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_17"
+      rect:
+        serializedVersion: 2
+        x: 2391
+        y: 3802
+        width: 308
+        height: 584
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4470a2c489db590800000000000000
+      internalID: -7656796338569919260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_19"
+      rect:
+        serializedVersion: 2
+        x: 2727
+        y: 3809
+        width: 325
+        height: 580
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09917bf0de7a56580800000000000000
+      internalID: -8834470457404614256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_21"
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 3792
+        width: 310
+        height: 599
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c5d931641f26ab0800000000000000
+      internalID: -5016181751658226547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_28"
+      rect:
+        serializedVersion: 2
+        x: 4495
+        y: 3806
+        width: 401
+        height: 534
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0808b6666f12fd0800000000000000
+      internalID: -2368341009269489466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_107"
+      rect:
+        serializedVersion: 2
+        x: 3867
+        y: 3044
+        width: 349
+        height: 550
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91acf2ec69fe5c410800000000000000
+      internalID: 1496865882153929241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_115"
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 3007
+        width: 389
+        height: 503
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09deed5af09cc5950800000000000000
+      internalID: 6439242636277509520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_185"
+      rect:
+        serializedVersion: 2
+        x: 4893
+        y: 2150
+        width: 421
+        height: 610
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fbffa36cd7d4990800000000000000
+      internalID: -7400120322353021065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_191"
+      rect:
+        serializedVersion: 2
+        x: 3321
+        y: 2281
+        width: 470
+        height: 455
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb816d426d63ba40800000000000000
+      internalID: 5382766248610335688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_264"
+      rect:
+        serializedVersion: 2
+        x: 4940
+        y: 1553
+        width: 322
+        height: 527
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcb6fa6a6b2f0790800000000000000
+      internalID: -7561777513270690631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_265"
+      rect:
+        serializedVersion: 2
+        x: 5238
+        y: 1922
+        width: 4
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133c6f81f9e0caeb0800000000000000
+      internalID: -4707371434027597007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_2"
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 3797
+        width: 328
+        height: 591
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88e13d4bb39d184338a0c4f3552cf126
+      internalID: 552594915595434946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_3"
+      rect:
+        serializedVersion: 2
+        x: 2526
+        y: 2331
+        width: 391
+        height: 487
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ec7c52e1f9c9f1429088bcaf9de2f11
+      internalID: 8957880127940489812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_13"
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 3799
+        width: 352
+        height: 634
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6211578df69ccf5f29b25458de492789
+      internalID: 8736873855692341260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_16"
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 3798
+        width: 316
+        height: 598
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11e63bf03a358149b928d0b87134db2b
+      internalID: 7852571697211435439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_20"
+      rect:
+        serializedVersion: 2
+        x: 3385
+        y: 3791
+        width: 327
+        height: 593
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c7b41e4837f66475a1f32b2e3392b7b
+      internalID: -6694904057140741668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_26"
+      rect:
+        serializedVersion: 2
+        x: 3787
+        y: 3800
+        width: 449
+        height: 542
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6423f9ff66be7f7a6927e771dfae365b
+      internalID: 2661370083337232505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_44"
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 3669
+        width: 374
+        height: 418
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5132f51b75ef5fbb9d08319572e6296
+      internalID: 8635495661699116018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_48"
+      rect:
+        serializedVersion: 2
+        x: 5231
+        y: 3470
+        width: 425
+        height: 568
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e09f2b4dc4ce58318b349f72dfe430f7
+      internalID: -3138007497851097292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_52"
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 3961
+        width: 7
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16c28ae3887162adba1955c8fa10ca1c
+      internalID: 2178228331969527796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_95"
+      rect:
+        serializedVersion: 2
+        x: 4327
+        y: 2997
+        width: 429
+        height: 637
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ea8f538cbe6924299208fb81211a213
+      internalID: -8911250303213568849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_99"
+      rect:
+        serializedVersion: 2
+        x: 2458
+        y: 3617
+        width: 237
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7f5bcdca36e9ed7c9ae937c4cf3bbee
+      internalID: 936054838487848682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_102"
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 3002
+        width: 559
+        height: 572
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62c3bd10fe10edf63bbc884957fd1b1a
+      internalID: -2506910422844365181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_110"
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 3014
+        width: 350
+        height: 546
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29d0cdc13bad0b9f59eb8e9e0c7608fa
+      internalID: -8250044175142659352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_114"
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 2999
+        width: 372
+        height: 515
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7919c2978d886cd6e82bef215a62408b
+      internalID: -9191942505215586214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_117"
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 2996
+        width: 355
+        height: 441
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f879350beccca04c5a6e78ece196174d
+      internalID: 1330476533443547326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_120"
+      rect:
+        serializedVersion: 2
+        x: 4906
+        y: 2988
+        width: 424
+        height: 452
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5000dafc60818a1584b104fe98b7d63
+      internalID: -1619256898657787613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_146"
+      rect:
+        serializedVersion: 2
+        x: 4900
+        y: 3090
+        width: 5
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24ab3947d584a5e3fa158813e3805587
+      internalID: -8405232481203001294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_149"
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 2990
+        width: 5
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 607442039a2db932694b62ad6380556e
+      internalID: 7722640146823709764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_150"
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 2990
+        width: 11
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc36317874f2c59c891a0c422aaef125
+      internalID: 5310944599169887838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_151"
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 2990
+        width: 12
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 726ee0e46bed0066f8f7de74a27ca0ae
+      internalID: -962956517264539177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_152"
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 2990
+        width: 31
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29b3c03db2ab993b09ab4af999d0b232
+      internalID: -5461542856479871348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_169"
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 2855
+        width: 5
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb6f0c273bbe5434fb16bea85b0a859e
+      internalID: -1496214814778739198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_172"
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 2279
+        width: 409
+        height: 552
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30f6a34585c083935816578aa0c9571d
+      internalID: -515720050991990052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_173"
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 2293
+        width: 370
+        height: 505
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 053b0b6521f231facb80b6ca7344381d
+      internalID: 2037709482992863058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_175"
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 2282
+        width: 510
+        height: 514
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 334330bd67730b3d3bf9df9cd0d8e625
+      internalID: 1864398996126721532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_177"
+      rect:
+        serializedVersion: 2
+        x: 2924
+        y: 2314
+        width: 375
+        height: 497
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 398d0f52d6d546f5694d7281c424d9e7
+      internalID: 8886026194024185356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_179"
+      rect:
+        serializedVersion: 2
+        x: 4028
+        y: 2241
+        width: 388
+        height: 554
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0294e0e9467575af990cd37b9fd38e3b
+      internalID: -5163307586014245280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_180"
+      rect:
+        serializedVersion: 2
+        x: 4274
+        y: 2794
+        width: 4
+        height: 4
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84c4652f110137094b7ddfa9f802d0dc
+      internalID: 4958205567881852620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_182"
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 2301
+        width: 522
+        height: 459
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6083e20145970e6819884f5d096ecf84
+      internalID: -8857098583596525612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_183"
+      rect:
+        serializedVersion: 2
+        x: 4417
+        y: 2751
+        width: 5
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1890379222ffcdca8ac5b1dddb9ec727
+      internalID: -166847508743240655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_184"
+      rect:
+        serializedVersion: 2
+        x: 4500
+        y: 2287
+        width: 396
+        height: 570
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 279d2f3c1cb0c9886aaf76f867bd3ca1
+      internalID: -5162732773916358026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_236"
+      rect:
+        serializedVersion: 2
+        x: 3639
+        y: 1567
+        width: 386
+        height: 633
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2881af06aab6d0bf9af57dab2f35a226
+      internalID: 5341408377726703798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_238"
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 2115
+        width: 4
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75731d38d0c5011ee9d2502e9a49d7af
+      internalID: -9174314523146062513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_249"
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1555
+        width: 385
+        height: 499
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21768581ef38a55c2bf9e1b6b1e40fa7
+      internalID: 4057012396193466093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_250"
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 1555
+        width: 349
+        height: 493
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0d28182dd348e7668599c0434fb33f5
+      internalID: 5578137072057539956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_253"
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1592
+        width: 445
+        height: 350
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3755450de8fd3295aa2a054823490e9
+      internalID: 8817697014705572789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_261"
+      rect:
+        serializedVersion: 2
+        x: 2744
+        y: 1556
+        width: 423
+        height: 474
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80728411e55dd4e528c8a34820fb0750
+      internalID: 364326668341556736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_262"
+      rect:
+        serializedVersion: 2
+        x: 3165
+        y: 1565
+        width: 392
+        height: 498
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c8a055521067856cbea98530af8185b
+      internalID: 6547703817680082997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_263"
+      rect:
+        serializedVersion: 2
+        x: 4863
+        y: 1910
+        width: 4
+        height: 10
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36f374569244e9b38a1fa1344ea8f5af
+      internalID: -4003362547004861016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_269"
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 1749
+        width: 6
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11a97af95e21e3a65b5c9f4c3fdef748
+      internalID: 8114225116328046201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_270"
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 1567
+        width: 559
+        height: 186
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a47ca37bf5495aac0a7b8686b63757ae
+      internalID: 6714930297129054333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_284"
+      rect:
+        serializedVersion: 2
+        x: 2738
+        y: 1567
+        width: 5
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ff10897a3d17cf7bb9e1b34113ef85f
+      internalID: 1025726338046542987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_4"
+      rect:
+        serializedVersion: 2
+        x: 2191
+        y: 4794
+        width: 607
+        height: 538
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a866c910761ba6bbcb85775328cea35f
+      internalID: 8788476583220780531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_5"
+      rect:
+        serializedVersion: 2
+        x: 2857
+        y: 4687
+        width: 585
+        height: 614
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d38b72b32ae56121796141f28ff00388
+      internalID: -5854503413325851327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_6"
+      rect:
+        serializedVersion: 2
+        x: 3468
+        y: 4649
+        width: 681
+        height: 570
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f00bae7f97f8f366387540e607e0dd57
+      internalID: 1184253679528029723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_7"
+      rect:
+        serializedVersion: 2
+        x: 5388
+        y: 2987
+        width: 525
+        height: 488
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 436376874d89ec8ccb4396e1af165433
+      internalID: 5397816120733057558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_8"
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 4671
+        width: 697
+        height: 608
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec4961ba2fb13ce3c8ce04edd786b3db
+      internalID: 4564128122649335524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_9"
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 4670
+        width: 346
+        height: 613
+      alignment: 9
+      pivot: {x: 0.50514054, y: 0.0027479471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42e620c11c8ca8ae48ba6f195dca4454
+      internalID: -3062216211984317552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ficha de Anima\xE7\xF5es em Cordel_10"
+      rect:
+        serializedVersion: 2
+        x: 3940
+        y: 5476
+        width: 656
+        height: 278
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be3aeae9c78250c3daf2a6d5d518d994
+      internalID: 9193330872546005325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bf01490f2ab9e6845b015e1d49863c8c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Ficha de Anima\xE7\xF5es em Cordel_0": 1376654066286256926
+      "Ficha de Anima\xE7\xF5es em Cordel_1": -6045211743342483280
+      "Ficha de Anima\xE7\xF5es em Cordel_10": 9193330872546005325
+      "Ficha de Anima\xE7\xF5es em Cordel_100": 4831604377791571444
+      "Ficha de Anima\xE7\xF5es em Cordel_101": 5667008335153805910
+      "Ficha de Anima\xE7\xF5es em Cordel_102": -2506910422844365181
+      "Ficha de Anima\xE7\xF5es em Cordel_103": -7866166506237306497
+      "Ficha de Anima\xE7\xF5es em Cordel_104": 1734938477567216527
+      "Ficha de Anima\xE7\xF5es em Cordel_105": 3103772587151732217
+      "Ficha de Anima\xE7\xF5es em Cordel_106": 373573166664147883
+      "Ficha de Anima\xE7\xF5es em Cordel_107": 1496865882153929241
+      "Ficha de Anima\xE7\xF5es em Cordel_108": 4599052254320163019
+      "Ficha de Anima\xE7\xF5es em Cordel_109": -4990176612066746453
+      "Ficha de Anima\xE7\xF5es em Cordel_11": -4448521003260353657
+      "Ficha de Anima\xE7\xF5es em Cordel_110": -8250044175142659352
+      "Ficha de Anima\xE7\xF5es em Cordel_111": 3061807037812246172
+      "Ficha de Anima\xE7\xF5es em Cordel_112": -8012964301484381962
+      "Ficha de Anima\xE7\xF5es em Cordel_113": 8491852947650234691
+      "Ficha de Anima\xE7\xF5es em Cordel_114": -9191942505215586214
+      "Ficha de Anima\xE7\xF5es em Cordel_115": 6439242636277509520
+      "Ficha de Anima\xE7\xF5es em Cordel_116": -6415656525065374571
+      "Ficha de Anima\xE7\xF5es em Cordel_117": 1330476533443547326
+      "Ficha de Anima\xE7\xF5es em Cordel_118": -7896170728217662891
+      "Ficha de Anima\xE7\xF5es em Cordel_119": 8573896398526669919
+      "Ficha de Anima\xE7\xF5es em Cordel_12": 3291648202280891879
+      "Ficha de Anima\xE7\xF5es em Cordel_120": -1619256898657787613
+      "Ficha de Anima\xE7\xF5es em Cordel_121": 827702212395072586
+      "Ficha de Anima\xE7\xF5es em Cordel_122": -5870947316311322633
+      "Ficha de Anima\xE7\xF5es em Cordel_123": 7188846362813069810
+      "Ficha de Anima\xE7\xF5es em Cordel_124": -4005384368975371398
+      "Ficha de Anima\xE7\xF5es em Cordel_125": -6660410758603379113
+      "Ficha de Anima\xE7\xF5es em Cordel_126": 3022731921124423366
+      "Ficha de Anima\xE7\xF5es em Cordel_127": 1403180198010884766
+      "Ficha de Anima\xE7\xF5es em Cordel_128": 5825166310662863559
+      "Ficha de Anima\xE7\xF5es em Cordel_129": -8853044269632419846
+      "Ficha de Anima\xE7\xF5es em Cordel_13": 8736873855692341260
+      "Ficha de Anima\xE7\xF5es em Cordel_130": -5963117639613972043
+      "Ficha de Anima\xE7\xF5es em Cordel_131": -7754262856283822778
+      "Ficha de Anima\xE7\xF5es em Cordel_132": -4973845698768993341
+      "Ficha de Anima\xE7\xF5es em Cordel_133": -7139401978698706570
+      "Ficha de Anima\xE7\xF5es em Cordel_134": 6161577946000112714
+      "Ficha de Anima\xE7\xF5es em Cordel_135": 8064136368341994090
+      "Ficha de Anima\xE7\xF5es em Cordel_136": -1598904613976376912
+      "Ficha de Anima\xE7\xF5es em Cordel_137": -8131722521704839395
+      "Ficha de Anima\xE7\xF5es em Cordel_138": -1556566921782034145
+      "Ficha de Anima\xE7\xF5es em Cordel_139": -1968661125636123813
+      "Ficha de Anima\xE7\xF5es em Cordel_14": 7350935607918470109
+      "Ficha de Anima\xE7\xF5es em Cordel_140": 8858544378078596140
+      "Ficha de Anima\xE7\xF5es em Cordel_141": 3465082558109473450
+      "Ficha de Anima\xE7\xF5es em Cordel_142": -7097881472473081982
+      "Ficha de Anima\xE7\xF5es em Cordel_143": 7287424629115808629
+      "Ficha de Anima\xE7\xF5es em Cordel_144": -3659412918456624228
+      "Ficha de Anima\xE7\xF5es em Cordel_145": -5527455227675745794
+      "Ficha de Anima\xE7\xF5es em Cordel_146": -8405232481203001294
+      "Ficha de Anima\xE7\xF5es em Cordel_147": 629251240237902619
+      "Ficha de Anima\xE7\xF5es em Cordel_148": -1460202396754059373
+      "Ficha de Anima\xE7\xF5es em Cordel_149": 7722640146823709764
+      "Ficha de Anima\xE7\xF5es em Cordel_15": 470651004429774095
+      "Ficha de Anima\xE7\xF5es em Cordel_150": 5310944599169887838
+      "Ficha de Anima\xE7\xF5es em Cordel_151": -962956517264539177
+      "Ficha de Anima\xE7\xF5es em Cordel_152": -5461542856479871348
+      "Ficha de Anima\xE7\xF5es em Cordel_153": -213934001132640768
+      "Ficha de Anima\xE7\xF5es em Cordel_154": 7849036690987523301
+      "Ficha de Anima\xE7\xF5es em Cordel_155": 8502501567748188183
+      "Ficha de Anima\xE7\xF5es em Cordel_156": -8148105407440593112
+      "Ficha de Anima\xE7\xF5es em Cordel_157": 3552075903460168063
+      "Ficha de Anima\xE7\xF5es em Cordel_158": 5523445601578294417
+      "Ficha de Anima\xE7\xF5es em Cordel_159": 9179450664126885634
+      "Ficha de Anima\xE7\xF5es em Cordel_16": 7852571697211435439
+      "Ficha de Anima\xE7\xF5es em Cordel_160": -6486254867799749911
+      "Ficha de Anima\xE7\xF5es em Cordel_161": 148164403158586940
+      "Ficha de Anima\xE7\xF5es em Cordel_162": 6276716493237407247
+      "Ficha de Anima\xE7\xF5es em Cordel_163": 3504795305234100886
+      "Ficha de Anima\xE7\xF5es em Cordel_164": -1145767739080308195
+      "Ficha de Anima\xE7\xF5es em Cordel_165": -3362722864317263247
+      "Ficha de Anima\xE7\xF5es em Cordel_166": 1312567745175230608
+      "Ficha de Anima\xE7\xF5es em Cordel_167": 6983870783276956024
+      "Ficha de Anima\xE7\xF5es em Cordel_168": 5434203302882779986
+      "Ficha de Anima\xE7\xF5es em Cordel_169": -1496214814778739198
+      "Ficha de Anima\xE7\xF5es em Cordel_17": -7656796338569919260
+      "Ficha de Anima\xE7\xF5es em Cordel_170": -9124472822748116528
+      "Ficha de Anima\xE7\xF5es em Cordel_171": -7214305984049935343
+      "Ficha de Anima\xE7\xF5es em Cordel_172": -515720050991990052
+      "Ficha de Anima\xE7\xF5es em Cordel_173": 2037709482992863058
+      "Ficha de Anima\xE7\xF5es em Cordel_174": 501160483845275401
+      "Ficha de Anima\xE7\xF5es em Cordel_175": 1864398996126721532
+      "Ficha de Anima\xE7\xF5es em Cordel_176": -4797982606018738634
+      "Ficha de Anima\xE7\xF5es em Cordel_177": 8886026194024185356
+      "Ficha de Anima\xE7\xF5es em Cordel_178": 3363524757892150653
+      "Ficha de Anima\xE7\xF5es em Cordel_179": -5163307586014245280
+      "Ficha de Anima\xE7\xF5es em Cordel_18": 2939927936508645428
+      "Ficha de Anima\xE7\xF5es em Cordel_180": 4958205567881852620
+      "Ficha de Anima\xE7\xF5es em Cordel_181": -3852919728391375607
+      "Ficha de Anima\xE7\xF5es em Cordel_182": -8857098583596525612
+      "Ficha de Anima\xE7\xF5es em Cordel_183": -166847508743240655
+      "Ficha de Anima\xE7\xF5es em Cordel_184": -5162732773916358026
+      "Ficha de Anima\xE7\xF5es em Cordel_185": -7400120322353021065
+      "Ficha de Anima\xE7\xF5es em Cordel_186": -6582879276616556474
+      "Ficha de Anima\xE7\xF5es em Cordel_187": 6230230331953285345
+      "Ficha de Anima\xE7\xF5es em Cordel_188": -4793185894970340673
+      "Ficha de Anima\xE7\xF5es em Cordel_189": 5864250100620247635
+      "Ficha de Anima\xE7\xF5es em Cordel_19": -8834470457404614256
+      "Ficha de Anima\xE7\xF5es em Cordel_190": -3577872586155767910
+      "Ficha de Anima\xE7\xF5es em Cordel_191": 5382766248610335688
+      "Ficha de Anima\xE7\xF5es em Cordel_192": 6789963601748017618
+      "Ficha de Anima\xE7\xF5es em Cordel_193": -4545285119107328718
+      "Ficha de Anima\xE7\xF5es em Cordel_194": -6346052238384462473
+      "Ficha de Anima\xE7\xF5es em Cordel_195": -3137826366622213138
+      "Ficha de Anima\xE7\xF5es em Cordel_196": 2881232005218785634
+      "Ficha de Anima\xE7\xF5es em Cordel_197": 6745817899448583818
+      "Ficha de Anima\xE7\xF5es em Cordel_198": 9151488518781553917
+      "Ficha de Anima\xE7\xF5es em Cordel_199": 5148687969107725934
+      "Ficha de Anima\xE7\xF5es em Cordel_2": 552594915595434946
+      "Ficha de Anima\xE7\xF5es em Cordel_20": -6694904057140741668
+      "Ficha de Anima\xE7\xF5es em Cordel_200": -3450170536581627320
+      "Ficha de Anima\xE7\xF5es em Cordel_201": 903057113593141716
+      "Ficha de Anima\xE7\xF5es em Cordel_202": 509753534061128877
+      "Ficha de Anima\xE7\xF5es em Cordel_203": 5943454179183523069
+      "Ficha de Anima\xE7\xF5es em Cordel_204": -4780744436254614713
+      "Ficha de Anima\xE7\xF5es em Cordel_205": 3703331906478978395
+      "Ficha de Anima\xE7\xF5es em Cordel_206": 4790884740870349466
+      "Ficha de Anima\xE7\xF5es em Cordel_207": -4441216164957270463
+      "Ficha de Anima\xE7\xF5es em Cordel_208": -44287524635457640
+      "Ficha de Anima\xE7\xF5es em Cordel_209": 6742858111308339858
+      "Ficha de Anima\xE7\xF5es em Cordel_21": -5016181751658226547
+      "Ficha de Anima\xE7\xF5es em Cordel_210": 754062995895362248
+      "Ficha de Anima\xE7\xF5es em Cordel_211": 5572073580604616665
+      "Ficha de Anima\xE7\xF5es em Cordel_212": -4222138301462918683
+      "Ficha de Anima\xE7\xF5es em Cordel_213": 756266780957374901
+      "Ficha de Anima\xE7\xF5es em Cordel_214": -1939815218359065077
+      "Ficha de Anima\xE7\xF5es em Cordel_215": 3542960634389239563
+      "Ficha de Anima\xE7\xF5es em Cordel_216": -2911723148705617224
+      "Ficha de Anima\xE7\xF5es em Cordel_217": 4512455152505935998
+      "Ficha de Anima\xE7\xF5es em Cordel_218": 888007837366628824
+      "Ficha de Anima\xE7\xF5es em Cordel_219": 1062304145021755445
+      "Ficha de Anima\xE7\xF5es em Cordel_22": -6420423162228352794
+      "Ficha de Anima\xE7\xF5es em Cordel_220": -2341608197289916305
+      "Ficha de Anima\xE7\xF5es em Cordel_221": 2866008238248604868
+      "Ficha de Anima\xE7\xF5es em Cordel_222": 1993413271893669755
+      "Ficha de Anima\xE7\xF5es em Cordel_223": -8032742357054386124
+      "Ficha de Anima\xE7\xF5es em Cordel_224": 2773338186860148733
+      "Ficha de Anima\xE7\xF5es em Cordel_225": 6934693021680937890
+      "Ficha de Anima\xE7\xF5es em Cordel_226": -4048800369917455843
+      "Ficha de Anima\xE7\xF5es em Cordel_227": 7128937661368762638
+      "Ficha de Anima\xE7\xF5es em Cordel_228": -1664609062280594752
+      "Ficha de Anima\xE7\xF5es em Cordel_229": -227359617636542667
+      "Ficha de Anima\xE7\xF5es em Cordel_23": 6060019428938590833
+      "Ficha de Anima\xE7\xF5es em Cordel_230": -5074422683560441743
+      "Ficha de Anima\xE7\xF5es em Cordel_231": -8917174800448360579
+      "Ficha de Anima\xE7\xF5es em Cordel_232": -7430277208688421313
+      "Ficha de Anima\xE7\xF5es em Cordel_233": 2341501743099774759
+      "Ficha de Anima\xE7\xF5es em Cordel_234": 6366481194230193717
+      "Ficha de Anima\xE7\xF5es em Cordel_235": -8985935949249266466
+      "Ficha de Anima\xE7\xF5es em Cordel_236": 5341408377726703798
+      "Ficha de Anima\xE7\xF5es em Cordel_237": 3845774406764999516
+      "Ficha de Anima\xE7\xF5es em Cordel_238": -9174314523146062513
+      "Ficha de Anima\xE7\xF5es em Cordel_239": -5464545813914834756
+      "Ficha de Anima\xE7\xF5es em Cordel_24": 6951703225296022834
+      "Ficha de Anima\xE7\xF5es em Cordel_240": 7147540317247947316
+      "Ficha de Anima\xE7\xF5es em Cordel_241": -7517047573753060359
+      "Ficha de Anima\xE7\xF5es em Cordel_242": 7883313641443219793
+      "Ficha de Anima\xE7\xF5es em Cordel_243": -8447680493853759177
+      "Ficha de Anima\xE7\xF5es em Cordel_244": 5129816876429216382
+      "Ficha de Anima\xE7\xF5es em Cordel_245": -5979993766459110892
+      "Ficha de Anima\xE7\xF5es em Cordel_246": -5995433736388588687
+      "Ficha de Anima\xE7\xF5es em Cordel_247": -4265265891400269104
+      "Ficha de Anima\xE7\xF5es em Cordel_248": 5527494024399743902
+      "Ficha de Anima\xE7\xF5es em Cordel_249": 4057012396193466093
+      "Ficha de Anima\xE7\xF5es em Cordel_25": -3146985678940645107
+      "Ficha de Anima\xE7\xF5es em Cordel_250": 5578137072057539956
+      "Ficha de Anima\xE7\xF5es em Cordel_251": -8724784373161490354
+      "Ficha de Anima\xE7\xF5es em Cordel_252": -5472195466750697231
+      "Ficha de Anima\xE7\xF5es em Cordel_253": 8817697014705572789
+      "Ficha de Anima\xE7\xF5es em Cordel_254": 6802202636311073130
+      "Ficha de Anima\xE7\xF5es em Cordel_255": 5853779681779954548
+      "Ficha de Anima\xE7\xF5es em Cordel_256": 2839612020942824272
+      "Ficha de Anima\xE7\xF5es em Cordel_257": 793784221068793562
+      "Ficha de Anima\xE7\xF5es em Cordel_258": -221677926696518327
+      "Ficha de Anima\xE7\xF5es em Cordel_259": 5316353845348499849
+      "Ficha de Anima\xE7\xF5es em Cordel_26": 2661370083337232505
+      "Ficha de Anima\xE7\xF5es em Cordel_260": 9140560950823067303
+      "Ficha de Anima\xE7\xF5es em Cordel_261": 364326668341556736
+      "Ficha de Anima\xE7\xF5es em Cordel_262": 6547703817680082997
+      "Ficha de Anima\xE7\xF5es em Cordel_263": -4003362547004861016
+      "Ficha de Anima\xE7\xF5es em Cordel_264": -7561777513270690631
+      "Ficha de Anima\xE7\xF5es em Cordel_265": -4707371434027597007
+      "Ficha de Anima\xE7\xF5es em Cordel_266": 4798534382746199077
+      "Ficha de Anima\xE7\xF5es em Cordel_267": 331985816849332674
+      "Ficha de Anima\xE7\xF5es em Cordel_268": -8891621391193103669
+      "Ficha de Anima\xE7\xF5es em Cordel_269": 8114225116328046201
+      "Ficha de Anima\xE7\xF5es em Cordel_27": -8006472732932608793
+      "Ficha de Anima\xE7\xF5es em Cordel_270": 6714930297129054333
+      "Ficha de Anima\xE7\xF5es em Cordel_271": -6890131582302070535
+      "Ficha de Anima\xE7\xF5es em Cordel_272": 5364377070696396530
+      "Ficha de Anima\xE7\xF5es em Cordel_273": -5078996897757849571
+      "Ficha de Anima\xE7\xF5es em Cordel_274": 6795092608799735428
+      "Ficha de Anima\xE7\xF5es em Cordel_275": 9221229800144462323
+      "Ficha de Anima\xE7\xF5es em Cordel_276": 3516876421569801040
+      "Ficha de Anima\xE7\xF5es em Cordel_277": -3620929150987605924
+      "Ficha de Anima\xE7\xF5es em Cordel_278": 1541389084141780974
+      "Ficha de Anima\xE7\xF5es em Cordel_279": -6969922113770656216
+      "Ficha de Anima\xE7\xF5es em Cordel_28": -2368341009269489466
+      "Ficha de Anima\xE7\xF5es em Cordel_280": 3900956567314431164
+      "Ficha de Anima\xE7\xF5es em Cordel_281": -3317103187697492018
+      "Ficha de Anima\xE7\xF5es em Cordel_282": 1544137833871210790
+      "Ficha de Anima\xE7\xF5es em Cordel_283": 3571535534089515643
+      "Ficha de Anima\xE7\xF5es em Cordel_284": 1025726338046542987
+      "Ficha de Anima\xE7\xF5es em Cordel_29": 3800509606406706768
+      "Ficha de Anima\xE7\xF5es em Cordel_3": 8957880127940489812
+      "Ficha de Anima\xE7\xF5es em Cordel_30": -4976972041532154281
+      "Ficha de Anima\xE7\xF5es em Cordel_31": -1585287433677546979
+      "Ficha de Anima\xE7\xF5es em Cordel_32": 5236286805955719388
+      "Ficha de Anima\xE7\xF5es em Cordel_33": 6494476894718368542
+      "Ficha de Anima\xE7\xF5es em Cordel_34": 7194372287220606737
+      "Ficha de Anima\xE7\xF5es em Cordel_35": -7593534058464428607
+      "Ficha de Anima\xE7\xF5es em Cordel_36": 7950226666896243570
+      "Ficha de Anima\xE7\xF5es em Cordel_37": -6467151416729041431
+      "Ficha de Anima\xE7\xF5es em Cordel_38": -7249398975057455972
+      "Ficha de Anima\xE7\xF5es em Cordel_39": 8455253002970168513
+      "Ficha de Anima\xE7\xF5es em Cordel_4": 8788476583220780531
+      "Ficha de Anima\xE7\xF5es em Cordel_40": 8741002456194887601
+      "Ficha de Anima\xE7\xF5es em Cordel_41": 8083563604869280518
+      "Ficha de Anima\xE7\xF5es em Cordel_42": -3518923044215479784
+      "Ficha de Anima\xE7\xF5es em Cordel_43": -7732570407884696002
+      "Ficha de Anima\xE7\xF5es em Cordel_44": 8635495661699116018
+      "Ficha de Anima\xE7\xF5es em Cordel_45": 7414270108861806299
+      "Ficha de Anima\xE7\xF5es em Cordel_46": -1421867207311118098
+      "Ficha de Anima\xE7\xF5es em Cordel_47": -2654104735183294262
+      "Ficha de Anima\xE7\xF5es em Cordel_48": -3138007497851097292
+      "Ficha de Anima\xE7\xF5es em Cordel_49": -2116196751082216995
+      "Ficha de Anima\xE7\xF5es em Cordel_5": -5854503413325851327
+      "Ficha de Anima\xE7\xF5es em Cordel_50": 7738834658886736522
+      "Ficha de Anima\xE7\xF5es em Cordel_51": -1585290133198553944
+      "Ficha de Anima\xE7\xF5es em Cordel_52": 2178228331969527796
+      "Ficha de Anima\xE7\xF5es em Cordel_53": 5476101757780029635
+      "Ficha de Anima\xE7\xF5es em Cordel_54": -7419341830523774269
+      "Ficha de Anima\xE7\xF5es em Cordel_55": 8263520555645783057
+      "Ficha de Anima\xE7\xF5es em Cordel_56": 5150908156116682548
+      "Ficha de Anima\xE7\xF5es em Cordel_57": 1903904541783702486
+      "Ficha de Anima\xE7\xF5es em Cordel_58": -7189508538521672324
+      "Ficha de Anima\xE7\xF5es em Cordel_59": -1445149332784944704
+      "Ficha de Anima\xE7\xF5es em Cordel_6": 1184253679528029723
+      "Ficha de Anima\xE7\xF5es em Cordel_60": 8603338459224014192
+      "Ficha de Anima\xE7\xF5es em Cordel_61": -9038624932799829049
+      "Ficha de Anima\xE7\xF5es em Cordel_62": -745898915141590343
+      "Ficha de Anima\xE7\xF5es em Cordel_63": -7665036019192159824
+      "Ficha de Anima\xE7\xF5es em Cordel_64": -1578056579917720046
+      "Ficha de Anima\xE7\xF5es em Cordel_65": 4580007519343958379
+      "Ficha de Anima\xE7\xF5es em Cordel_66": -2792246888899732347
+      "Ficha de Anima\xE7\xF5es em Cordel_67": 8625623594795199155
+      "Ficha de Anima\xE7\xF5es em Cordel_68": 1733627613665230636
+      "Ficha de Anima\xE7\xF5es em Cordel_69": 1908850904950237601
+      "Ficha de Anima\xE7\xF5es em Cordel_7": 5397816120733057558
+      "Ficha de Anima\xE7\xF5es em Cordel_70": -4991094502485347342
+      "Ficha de Anima\xE7\xF5es em Cordel_71": -9098949965301814999
+      "Ficha de Anima\xE7\xF5es em Cordel_72": 3355057232843538742
+      "Ficha de Anima\xE7\xF5es em Cordel_73": 2711758563924833726
+      "Ficha de Anima\xE7\xF5es em Cordel_74": -6808657047022228993
+      "Ficha de Anima\xE7\xF5es em Cordel_75": 5718981325302819161
+      "Ficha de Anima\xE7\xF5es em Cordel_76": 1430538336808739247
+      "Ficha de Anima\xE7\xF5es em Cordel_77": 6556002866799987421
+      "Ficha de Anima\xE7\xF5es em Cordel_78": 1312746688695848907
+      "Ficha de Anima\xE7\xF5es em Cordel_79": 4481347718341074071
+      "Ficha de Anima\xE7\xF5es em Cordel_8": 4564128122649335524
+      "Ficha de Anima\xE7\xF5es em Cordel_80": -5490093947743088245
+      "Ficha de Anima\xE7\xF5es em Cordel_81": 7670390210161091424
+      "Ficha de Anima\xE7\xF5es em Cordel_82": 5882608991084272372
+      "Ficha de Anima\xE7\xF5es em Cordel_83": 7098533334193700256
+      "Ficha de Anima\xE7\xF5es em Cordel_84": 8529131584555504050
+      "Ficha de Anima\xE7\xF5es em Cordel_85": -3419288253193855842
+      "Ficha de Anima\xE7\xF5es em Cordel_86": -357942429553273706
+      "Ficha de Anima\xE7\xF5es em Cordel_87": -3995672747237631849
+      "Ficha de Anima\xE7\xF5es em Cordel_88": -9076323099747635703
+      "Ficha de Anima\xE7\xF5es em Cordel_89": -5774859780585528693
+      "Ficha de Anima\xE7\xF5es em Cordel_9": -3062216211984317552
+      "Ficha de Anima\xE7\xF5es em Cordel_90": -368655732681835378
+      "Ficha de Anima\xE7\xF5es em Cordel_91": -4229066340755016489
+      "Ficha de Anima\xE7\xF5es em Cordel_92": 3733913041948195651
+      "Ficha de Anima\xE7\xF5es em Cordel_93": -1581162717843797897
+      "Ficha de Anima\xE7\xF5es em Cordel_94": 8552881121386366841
+      "Ficha de Anima\xE7\xF5es em Cordel_95": -8911250303213568849
+      "Ficha de Anima\xE7\xF5es em Cordel_96": 6526918216581916402
+      "Ficha de Anima\xE7\xF5es em Cordel_97": 6625907039209049167
+      "Ficha de Anima\xE7\xF5es em Cordel_98": -7277820705993983131
+      "Ficha de Anima\xE7\xF5es em Cordel_99": 936054838487848682
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

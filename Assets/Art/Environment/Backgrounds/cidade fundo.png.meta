@@ -1,0 +1,353 @@
+fileFormatVersion: 2
+guid: e339d33aa2d2fe6c8935175b76c86347
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1952278182485619986
+    second: cidade fundo_0
+  - first:
+      213: -1204686671574802151
+    second: cidade fundo_1
+  - first:
+      213: 5460203676433016120
+    second: cidade fundo_2
+  - first:
+      213: -1001055411936480577
+    second: cidade fundo_3
+  - first:
+      213: -8537975462767450408
+    second: cidade fundo_4
+  - first:
+      213: 7281269018128672757
+    second: cidade fundo_5
+  - first:
+      213: 4366963329342371169
+    second: cidade fundo_6
+  - first:
+      213: 6504930902196233842
+    second: cidade fundo_7
+  - first:
+      213: 8786081264225030522
+    second: cidade fundo_8
+  - first:
+      213: 2327864601468776891
+    second: cidade fundo_9
+  - first:
+      213: -6781425234276893529
+    second: cidade fundo_10
+  - first:
+      213: -5802787394120969482
+    second: cidade fundo_11
+  - first:
+      213: -8207353352120495345
+    second: cidade fundo_12
+  - first:
+      213: -4569764687044425008
+    second: cidade fundo_13
+  - first:
+      213: -9135811698377660815
+    second: cidade fundo_14
+  - first:
+      213: -5594478207531907249
+    second: cidade fundo_15
+  - first:
+      213: 7760745722984793967
+    second: cidade fundo_16
+  - first:
+      213: -3966622767339550918
+    second: cidade fundo_17
+  - first:
+      213: 771966137453387618
+    second: cidade fundo_18
+  - first:
+      213: 1290436272555577372
+    second: cidade fundo_19
+  - first:
+      213: -4596130236742350809
+    second: cidade fundo_20
+  - first:
+      213: 8527494730094040305
+    second: cidade fundo_21
+  - first:
+      213: -4102956906029151377
+    second: cidade fundo_22
+  - first:
+      213: 174780525806731356
+    second: cidade fundo_23
+  - first:
+      213: 7885803713025822254
+    second: cidade fundo_24
+  - first:
+      213: -548911765550204164
+    second: cidade fundo_25
+  - first:
+      213: -7116633448029338284
+    second: cidade fundo_26
+  - first:
+      213: 3454258405180094997
+    second: cidade fundo_27
+  - first:
+      213: 5736189290496800666
+    second: cidade fundo_28
+  - first:
+      213: 167494040710308282
+    second: cidade fundo_29
+  - first:
+      213: 4308934756831434280
+    second: cidade fundo_30
+  - first:
+      213: -8322570783425355994
+    second: cidade fundo_31
+  - first:
+      213: -7504944213785727162
+    second: cidade fundo_32
+  - first:
+      213: -413186190457397882
+    second: cidade fundo_33
+  - first:
+      213: -2048299148568048024
+    second: cidade fundo_34
+  - first:
+      213: -1088795702152628260
+    second: cidade fundo_35
+  - first:
+      213: -7959899233576085932
+    second: cidade fundo_36
+  - first:
+      213: -4356816652468375157
+    second: cidade fundo_37
+  - first:
+      213: 71835758593294209
+    second: cidade fundo_38
+  - first:
+      213: 7778165179928541312
+    second: cidade fundo_39
+  - first:
+      213: -6207374115161623381
+    second: cidade fundo_40
+  - first:
+      213: 3291566581820913866
+    second: cidade fundo_41
+  - first:
+      213: -4534888632006517943
+    second: cidade fundo_42
+  - first:
+      213: 5511597039024295537
+    second: cidade fundo_43
+  - first:
+      213: 43344448629205920
+    second: cidade fundo_44
+  - first:
+      213: -6812391390050157386
+    second: cidade fundo_45
+  - first:
+      213: 3806870825919604229
+    second: cidade fundo_46
+  - first:
+      213: -3248265085488841809
+    second: cidade fundo_47
+  - first:
+      213: 5311641719030218608
+    second: cidade fundo_48
+  - first:
+      213: 3616670648358342348
+    second: cidade fundo_49
+  - first:
+      213: 1489754230296110019
+    second: cidade fundo_50
+  - first:
+      213: -3093410559848372347
+    second: cidade fundo_51
+  - first:
+      213: 8095936311405942395
+    second: cidade fundo_52
+  - first:
+      213: 2022289625093303677
+    second: cidade fundo_53
+  - first:
+      213: -2437234403701461948
+    second: cidade fundo_54
+  - first:
+      213: 1510966074581844455
+    second: cidade fundo_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cidade fundo_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 32
+        width: 2077
+        height: 792
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea033e265d18e4e0800000000000000
+      internalID: -1952278182485619986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 96acc98e555476d938387d2c3ff15f27
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      cidade fundo_0: -1952278182485619986
+      cidade fundo_1: -1204686671574802151
+      cidade fundo_10: -6781425234276893529
+      cidade fundo_11: -5802787394120969482
+      cidade fundo_12: -8207353352120495345
+      cidade fundo_13: -4569764687044425008
+      cidade fundo_14: -9135811698377660815
+      cidade fundo_15: -5594478207531907249
+      cidade fundo_16: 7760745722984793967
+      cidade fundo_17: -3966622767339550918
+      cidade fundo_18: 771966137453387618
+      cidade fundo_19: 1290436272555577372
+      cidade fundo_2: 5460203676433016120
+      cidade fundo_20: -4596130236742350809
+      cidade fundo_21: 8527494730094040305
+      cidade fundo_22: -4102956906029151377
+      cidade fundo_23: 174780525806731356
+      cidade fundo_24: 7885803713025822254
+      cidade fundo_25: -548911765550204164
+      cidade fundo_26: -7116633448029338284
+      cidade fundo_3: -1001055411936480577
+      cidade fundo_4: -8537975462767450408
+      cidade fundo_5: 7281269018128672757
+      cidade fundo_6: 4366963329342371169
+      cidade fundo_7: 6504930902196233842
+      cidade fundo_8: 8786081264225030522
+      cidade fundo_9: 2327864601468776891
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

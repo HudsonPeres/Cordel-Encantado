@@ -1,0 +1,254 @@
+fileFormatVersion: 2
+guid: cf346361104ed44c886e4145d026c0a2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8125063950708218916
+    second: Comida_0
+  - first:
+      213: -2796012380333515555
+    second: Comida_1
+  - first:
+      213: -4149898768773423037
+    second: Comida_2
+  - first:
+      213: -490300568841496216
+    second: Comida_3
+  - first:
+      213: 2547304191713069198
+    second: Comida_4
+  - first:
+      213: 7903953463233176625
+    second: Comida_5
+  - first:
+      213: -7970393181573931565
+    second: Comida_6
+  - first:
+      213: 5147109498405267777
+    second: Comida_7
+  - first:
+      213: -5641193711723925713
+    second: Comida_8
+  - first:
+      213: 5748856653623453194
+    second: Comida_9
+  - first:
+      213: 348877675317011585
+    second: Comida_10
+  - first:
+      213: 5197473666760988560
+    second: Comida_11
+  - first:
+      213: 8364024393827542218
+    second: Comida_12
+  - first:
+      213: -6580311697580536970
+    second: Comida_13
+  - first:
+      213: -1278520978542264870
+    second: Comida_14
+  - first:
+      213: 39187673466749312
+    second: Comida_15
+  - first:
+      213: 9026748065109754885
+    second: Comida_16
+  - first:
+      213: -5152410579121287354
+    second: Comida_17
+  - first:
+      213: 26007550856916373
+    second: Comida_18
+  - first:
+      213: 5952785217569258725
+    second: Comida_19
+  - first:
+      213: -7788199919373394440
+    second: Comida_20
+  - first:
+      213: -2299241350277706040
+    second: Comida_21
+  - first:
+      213: -1593119557800396638
+    second: Comida_22
+  - first:
+      213: -5937654245597516270
+    second: Comida_23
+  - first:
+      213: 8656892379325351496
+    second: Comida_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Comida_3
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 10
+        width: 440
+        height: 538
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869d709fa3a1239f0800000000000000
+      internalID: -490300568841496216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4aa910ed117f899c396a96a4e1525e2f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Comida_0: -8125063950708218916
+      Comida_1: -2796012380333515555
+      Comida_10: 348877675317011585
+      Comida_11: 5197473666760988560
+      Comida_12: 8364024393827542218
+      Comida_13: -6580311697580536970
+      Comida_14: -1278520978542264870
+      Comida_15: 39187673466749312
+      Comida_16: 9026748065109754885
+      Comida_17: -5152410579121287354
+      Comida_18: 26007550856916373
+      Comida_19: 5952785217569258725
+      Comida_2: -4149898768773423037
+      Comida_20: -7788199919373394440
+      Comida_21: -2299241350277706040
+      Comida_22: -1593119557800396638
+      Comida_23: -5937654245597516270
+      Comida_24: 8656892379325351496
+      Comida_3: -490300568841496216
+      Comida_4: 2547304191713069198
+      Comida_5: 7903953463233176625
+      Comida_6: -7970393181573931565
+      Comida_7: 5147109498405267777
+      Comida_8: -5641193711723925713
+      Comida_9: 5748856653623453194
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

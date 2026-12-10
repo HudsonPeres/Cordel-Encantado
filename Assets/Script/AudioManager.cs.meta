@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 8f21bcd186c9d7af2905c09570da4b08
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - musicaMenuIntro: {fileID: 8300000, guid: f2df9de126fb9fd27be9ef32c71426c9, type: 3}
+  - musicaJogo: {fileID: 8300000, guid: ae89b59511d716efe937e899fcee33de, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
