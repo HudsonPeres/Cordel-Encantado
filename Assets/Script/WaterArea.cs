@@ -3,10 +3,10 @@ using UnityEngine;
 public class WaterArea : MonoBehaviour
 {
     private bool jaColetou = false;
+    public AudioClip somColeta; 
 
     void Start()
     {
-        // Se já tem a água, desativa a área para não tocar o som nem coletar de novo
         if (GameManager.instancia != null && GameManager.instancia.temAgua)
         {
             gameObject.SetActive(false);
@@ -20,6 +20,13 @@ public class WaterArea : MonoBehaviour
             if (GameManager.instancia != null)
             {
                 GameManager.instancia.ColetarItem("Agua");
+                
+                // Toca o som de coleta
+                if (somColeta != null && AudioManager.instancia != null)
+                {
+                    AudioManager.instancia.TocarSFX(somColeta);
+                }
+
                 jaColetou = true; 
             }
         }

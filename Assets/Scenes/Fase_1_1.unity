@@ -1758,7 +1758,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3057648efce529b778e3251aba2a707e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WaterArea
-  somColeta: {fileID: 8300000, guid: 1f604f2082fb3e8d780d3b10a0b65da9, type: 3}
+  somColeta: {fileID: 0}
 --- !u!1 &592494606
 GameObject:
   m_ObjectHideFlags: 0
@@ -24593,6 +24593,10 @@ PrefabInstance:
       propertyPath: telaPreta
       value: 
       objectReference: {fileID: 215205138}
+    - target: {fileID: 90018393242380618, guid: e7c77ada4362d8715862464164ef09a3, type: 3}
+      propertyPath: modoImortal
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 90018393242380618, guid: e7c77ada4362d8715862464164ef09a3, type: 3}
       propertyPath: 'coracoesUI.Array.data[0]'
       value: 

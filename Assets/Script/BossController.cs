@@ -38,7 +38,6 @@ public class BossController : MonoBehaviour
     public AudioClip somTiro;
     private AudioSource audioSource;
 
-
     [Header("Drop de Vida")]
     public GameObject prefabCoracao;
     [Range(0f, 1f)] public float chanceDrop = 0.5f;
@@ -58,8 +57,7 @@ public class BossController : MonoBehaviour
         anim = GetComponent<Animator>();
         rb = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
-        
-        audioSource = GetComponent<AudioSource>(); // NOVO ÁUDIO: Pega o AudioSource
+        audioSource = GetComponent<AudioSource>(); 
         
         if (player == null) player = GameObject.FindGameObjectWithTag("Player").transform;
         
@@ -69,15 +67,20 @@ public class BossController : MonoBehaviour
 
     void Update()
     {
-        if (estaMorto) return; 
-
+        // 1. VERIFICA O DIÁLOGO PRIMEIRO (Mesmo se estiver morto, precisamos de fechar a caixa)
         if (emDialogo)
         {
-            bool botaoAcao = Input.GetKeyDown(KeyCode.T) || Input.GetButtonDown("Fire1") || Input.GetKeyDown(KeyCode.JoystickButton2);
+            bool botaoAcao = Input.GetKeyDown(KeyCode.T) || 
+                             Input.GetButtonDown("Fire1") || 
+                             Input.GetKeyDown(KeyCode.JoystickButton2);
             if (botaoAcao) FecharDialogo();
             return; 
         }
 
+        // 2. Agora sim, se estiver morto, ignora o resto da IA
+        if (estaMorto) return; 
+
+        // 3. Se estiver invencível ou a levar knockback, ignora o resto
         if (invulneravel || estaEmKnockback || player == null) return;
 
         float distancia = Vector2.Distance(transform.position, player.position);
@@ -211,9 +214,15 @@ public class BossController : MonoBehaviour
     {
         while (emDialogo) yield return null;
 
-        anim.SetTrigger("death");
-        yield return new WaitForSeconds(2f); 
+        // Garante que o tempo do jogo volta ao normal
+        Time.timeScale = 1f; 
 
+        anim.SetTrigger("death");
+        
+        // Usa Realtime para garantir que espera 2 segundos reais, mesmo se o jogo pausar
+        yield return new WaitForSecondsRealtime(2f); 
+
+        Debug.Log("Carregando cena: " + nomeProximaFaseFinal);
         SceneManager.LoadScene(nomeProximaFaseFinal);
     }
 
@@ -240,9 +249,7 @@ public class BossController : MonoBehaviour
         anim.SetTrigger("melee");
         
         if (somMelee != null && audioSource != null)
-        {
             audioSource.PlayOneShot(somMelee);
-        }
 
         yield return new WaitForSeconds(0.4f); 
         hitboxMelee.SetActive(true);
@@ -256,9 +263,7 @@ public class BossController : MonoBehaviour
         anim.SetTrigger("ranged");
         
         if (somTiro != null && audioSource != null)
-        {
             audioSource.PlayOneShot(somTiro);
-        }
 
         yield return new WaitForSeconds(0.6f); 
         
